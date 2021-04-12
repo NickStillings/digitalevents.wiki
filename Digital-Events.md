@@ -1,5 +1,3 @@
-## **What are Digital Events**
-
 For the intents of this toolkit, Digital Events refers a continuum of meetings, webinars, and virtual conferences. There are different decision points, tools, readiness, and planning needed depend on the scope of your event.
 
 ![A continuum of types of digital events](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.digitalevents.2.continuum.jpg)
@@ -25,7 +23,7 @@ The COVID-19 pandemic quarantine went into place just a few weeks before Microso
 In the late spring of 2020, Microsoft hosted their annual Build conference as a completely digital event. Watch Microsoft CVP of global events, Bob Bejan, in a behind-the-scenes look at how Microsoft transitioned its flagship developer conference into a fully virtual event experience.
 
 [![IMAGE ALT TEXT](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.digitalevents.4.build.jpg)](http://www.youtube.com/watch?v=lSTzqk8str "Video Title")
-[Building Build: a behind-the-scenes look at #MSBuild](https://youtu.be/Vsi8ubQeXNI)
+[Building Build: a behind-the-scenes look at #MSBuild](https://youtu.be/Vsi8ubQeXNIk)
 
 
 ***
