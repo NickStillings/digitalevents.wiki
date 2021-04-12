@@ -1,6 +1,8 @@
 ## **What are Digital Events**
 
-For the intents of this toolkit, Digital Events refers a continuum of meetings, webinars, and virtual conferences. There are different decision points, tools, readiness, and planning needed depend on the scope of your event:
+For the intents of this toolkit, Digital Events refers a continuum of meetings, webinars, and virtual conferences. There are different decision points, tools, readiness, and planning needed depend on the scope of your event.
+
+![A continuum of types of digital events](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.digitalevents.2.continuum.jpg)
 
 - **Meetings and Calls** - Personal, engaging interaction meeting virtually, face-to-face.
 - **Interactive Group Meetings** - Outcome-focused meetings to align on work, deliverables, status and next steps. Often scoped to a team, project, or specific stakeholders.
@@ -9,14 +11,24 @@ For the intents of this toolkit, Digital Events refers a continuum of meetings, 
 - **Broadcast Events** - Content delivered as a scalable media stream to a very large digital audience, often leveraging professional production tools and roles on the event team.
 - **Virtual Conference** - Multi session, multi delivery channel event, often running over several days with a unifying theme and a complex planning and execution process.
 
+
+
+***
+
+
 ## Microsoft MVP Summit, RD Summit, and Build
 
 The COVID-19 pandemic quarantine went into place just a few weeks before Microsoft&#39;s annual Most Valuable Professional (MVP)/Regional Director (RD) Summit, planned for March 2020. This event brings together Microsoft executives, product leaders and developers with our Most Valuable Professional (MVP) and Regional Director (RD) communities and serves all Microsoft product areas including Azure, Microsoft 365 and Business Applications Groups. With planning horizon of only a few weeks, we shifted to summit to a Digital Event, producing the event with Microsoft Teams and hosting the Summit in a Microsoft Team in Microsoft&#39;s production environment.
 
+![Quotes from the Microsoft MVP Summit](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.digitalevents.1.mvp.jpg)
+
 In the late spring of 2020, Microsoft hosted their annual Build conference as a completely digital event. Watch Microsoft CVP of global events, Bob Bejan, in a behind-the-scenes look at how Microsoft transitioned its flagship developer conference into a fully virtual event experience.
 
+[![IMAGE ALT TEXT](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.digitalevents.4.build.jpg)](http://www.youtube.com/watch?v=lSTzqk8str "Video Title")
 [Building Build: a behind-the-scenes look at #MSBuild](https://youtu.be/Vsi8ubQeXNI)
-`https://youtu.be/lSTzqk8strk`
+
+
+***
 
 
 ## Digital Events Key Learnings
@@ -27,3 +39,5 @@ We learned four critical things from a year of shifting all our flagship confere
 2. **Re-think your runway** - With a virtual event, there are no travel and entertainment costs for attendees, and as a result no &quot;cost&quot; to attending the event early. The attendee experience and engagement begin before the actual digital event begins, and continue after. Your digital event platform should include a toolset that allows engagement outside the timeframe of your actual event.
 3. **Earn attention, Keep attention** - As we learned in the COVID-19 pandemic, back-to-back online meetings create real fatigue and impact wellness. Shorter content sessions with frequent are better. Downloadable deep-dive content and reference information for follow-up after the event can offset the shorter sessions.
 4. **Connect with your audience** – Leverage interstitial content and a &quot;hero stream&quot; to anchor the attendee experience can ensure a connection throughout the event, while social media, in-session chat and event communities can drive ongoing connection with the audience.
+
+![Examples of Hero Stream and Interstitial Content](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.digitalevents.3.hero.jpg)
