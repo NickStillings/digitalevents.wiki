@@ -5,10 +5,13 @@
 - [PowerPoint Tips for Effective Presentations](https://support.microsoft.com/en-us/office/tips-for-creating-and-delivering-an-effective-presentation-f43156b0-20d2-4c51-8345-0c337cefb88b?ui=en-us&amp;rs=en-us&amp;ad=us#bm2) (basic best practices)
 - [LinkedIn Learning: Executive Presence on Video Conference Calls](https://www.linkedin.com/learning/executive-presence-on-video-conference-calls/)
 - [LinkedIn Learning: Creating a Basic Lighting Setup](https://www.linkedin.com/learning/web-video-lighting/creating-a-basic-lighting-setup-in-a-home-or-office)
+![Picture of the Teams help center](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.speaker.1.teamshelp.jpg)
 
 ## PowerPoint Presenter Coach
 
 Presentation skills are critical in the hybrid work environment, with more meetings and presentations than ever before. Presenter Coach provides users with feedback on their pace, use of monotone pitch, use of filler words, poor grammar, lack of originality, use of sensitive phrases, and more while they rehearse their presentations. At the end of each rehearsal, Presenter Coach generates a Summary Report highlighting key pieces of feedback to help digital event speakers become even better, more confident presenters.
+
+![Screenshot of PowerPoint Presenter Coach](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.speaker.2.presentercoach.jpg)
 
 ## Instructor-led Training for Effective Meetings## 
 
@@ -19,9 +22,13 @@ Learn how to make your meetings more engaging, productive, and meaningful:
 
 Additional live, online training classes designed to get up and running with Teams are scheduled every month at [https://aka.ms/teamslivetraining](https://aka.ms/teamslivetraining). Consider sharing these with your users or even holding a &quot;watch party&quot; instead of creating one-off training.
 
+![Team live training site screenshot](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.speaker.3.teamshelp.jpg)
+
 ## Digital Event Speaker Champions Community
 
 Champions can help reduce the strain on resources of the core IT services team. They&#39;re primarily motivated by helping others and help drive education and best practices. A Champion Community is interested in helping others master the art of speaking and presenting digitally. It&#39;s likely you have people within your organization today who are already adept at preparing and delivering content in digital events. Bring them together in a Digital Event Speaker Champion&#39;s Community.
+
+![Screenshot of a Champions Community](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.speaker.4.champion.jpg)
 
 **Create Champions Community Space**. You need a spot for meetings, questions, and shared best practices. A Team or Channel in Microsoft Teams or a Community in Microsoft Yammer are ideal spaces. A modern SharePoint Online site can be visually compelling but should be accompanied by Teams or Yammer to allow dialog and conversation.
 
