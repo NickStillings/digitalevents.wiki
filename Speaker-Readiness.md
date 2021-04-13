@@ -30,6 +30,9 @@ Additional live, online training classes designed to get up and running with Tea
 
 ![Team live training site screenshot](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.speaker.3.teamshelp.jpg)
 
+[![Team live training site screenshot](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.speaker.3.teamshelp.jpg)](https://aka.ms/teamslivetraining)
+
+
 
 ***
 
