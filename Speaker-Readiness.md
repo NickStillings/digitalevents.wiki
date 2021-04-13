@@ -18,6 +18,7 @@ Presentation skills are critical in the hybrid work environment, with more meeti
 [![Screenshot of PowerPoint Presenter Coach](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.speaker.2.presentercoach.jpg)](https://support.microsoft.com/en-us/office/rehearse-your-slide-show-with-presenter-coach-cd7fc941-5c3b-498c-a225-83ef3f64f07b"Video Title")
 [Building Build: a behind-the-scenes look at #MSBuild](https://youtu.be/Vsi8ubQeXNIk)
 
+[![Screenshot of PowerPoint Presenter Coach](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.speaker.2.presentercoach.jpg)](https://support.microsoft.com/en-us/office/rehearse-your-slide-show-with-presenter-coach-cd7fc941-5c3b-498c-a225-83ef3f64f07b)
 
 
 
