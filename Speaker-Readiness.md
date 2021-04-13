@@ -28,9 +28,8 @@ Learn how to make your meetings more engaging, productive, and meaningful:
 
 Additional live, online training classes designed to get up and running with Teams are scheduled every month at [https://aka.ms/teamslivetraining](https://aka.ms/teamslivetraining). Consider sharing these with your users or even holding a &quot;watch party&quot; instead of creating one-off training.
 
-![Team live training site screenshot](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.speaker.3.teamshelp.jpg)
-
 [![Team live training site screenshot](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.speaker.3.teamshelp.jpg)](https://aka.ms/RunmeetingsTeams)
+
 
 
 
