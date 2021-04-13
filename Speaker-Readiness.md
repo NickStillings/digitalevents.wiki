@@ -13,11 +13,6 @@
 
 Presentation skills are critical in the hybrid work environment, with more meetings and presentations than ever before. Presenter Coach provides users with feedback on their pace, use of monotone pitch, use of filler words, poor grammar, lack of originality, use of sensitive phrases, and more while they rehearse their presentations. At the end of each rehearsal, Presenter Coach generates a Summary Report highlighting key pieces of feedback to help digital event speakers become even better, more confident presenters.
 
-![Screenshot of PowerPoint Presenter Coach](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.speaker.2.presentercoach.jpg)(https://support.microsoft.com/en-us/office/rehearse-your-slide-show-with-presenter-coach-cd7fc941-5c3b-498c-a225-83ef3f64f07b)
-
-[![Screenshot of PowerPoint Presenter Coach](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.speaker.2.presentercoach.jpg)](https://support.microsoft.com/en-us/office/rehearse-your-slide-show-with-presenter-coach-cd7fc941-5c3b-498c-a225-83ef3f64f07b"Video Title")
-[Building Build: a behind-the-scenes look at #MSBuild](https://youtu.be/Vsi8ubQeXNIk)
-
 [![Screenshot of PowerPoint Presenter Coach](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.speaker.2.presentercoach.jpg)](https://support.microsoft.com/en-us/office/rehearse-your-slide-show-with-presenter-coach-cd7fc941-5c3b-498c-a225-83ef3f64f07b)
 
 
