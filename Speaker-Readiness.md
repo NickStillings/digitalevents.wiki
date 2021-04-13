@@ -1,0 +1,36 @@
+## General Resources for Digital Event Presenters
+
+- [Microsoft Teams Help and Learning](https://support.microsoft.com/en-us/teams) (see section on Meetings)
+- [PowerPoint Help and Learning](https://support.microsoft.com/en-us/powerpoint) (review the section under Present)
+- [PowerPoint Tips for Effective Presentations](https://support.microsoft.com/en-us/office/tips-for-creating-and-delivering-an-effective-presentation-f43156b0-20d2-4c51-8345-0c337cefb88b?ui=en-us&amp;rs=en-us&amp;ad=us#bm2) (basic best practices)
+- [LinkedIn Learning: Executive Presence on Video Conference Calls](https://www.linkedin.com/learning/executive-presence-on-video-conference-calls/)
+- [LinkedIn Learning: Creating a Basic Lighting Setup](https://www.linkedin.com/learning/web-video-lighting/creating-a-basic-lighting-setup-in-a-home-or-office)
+
+## PowerPoint Presenter Coach
+
+Presentation skills are critical in the hybrid work environment, with more meetings and presentations than ever before. Presenter Coach provides users with feedback on their pace, use of monotone pitch, use of filler words, poor grammar, lack of originality, use of sensitive phrases, and more while they rehearse their presentations. At the end of each rehearsal, Presenter Coach generates a Summary Report highlighting key pieces of feedback to help digital event speakers become even better, more confident presenters.
+
+## Instructor-led Training for Effective Meetings## 
+
+Learn how to make your meetings more engaging, productive, and meaningful:
+
+- [Run effective meetings with Teams](https://aka.ms/RunmeetingsTeams) (Upcoming Live Sessions)
+- [Run effective meetings with Teams](https://youtu.be/bK6ArmNdseo) (OnDemand recording))
+
+Additional live, online training classes designed to get up and running with Teams are scheduled every month at [https://aka.ms/teamslivetraining](https://aka.ms/teamslivetraining). Consider sharing these with your users or even holding a &quot;watch party&quot; instead of creating one-off training.
+
+## Digital Event Speaker Champions Community
+
+Champions can help reduce the strain on resources of the core IT services team. They&#39;re primarily motivated by helping others and help drive education and best practices. A Champion Community is interested in helping others master the art of speaking and presenting digitally. It&#39;s likely you have people within your organization today who are already adept at preparing and delivering content in digital events. Bring them together in a Digital Event Speaker Champion&#39;s Community.
+
+**Create Champions Community Space**. You need a spot for meetings, questions, and shared best practices. A Team or Channel in Microsoft Teams or a Community in Microsoft Yammer are ideal spaces. A modern SharePoint Online site can be visually compelling but should be accompanied by Teams or Yammer to allow dialog and conversation.
+
+**Recruit a Champions Community Sponsor**. A community Sponsor might be a leader or executive in a stakeholder group in your organization. They could be someone accountable for internal communications or external evangelism. A sponsor in your organization&#39;s leadership can help evangelize the community, assist with any escalations, and advocate on your behalf.
+
+**Identify Your Champions**. Champions will often self-select and join a community once they&#39;re aware of the opportunity. Check with project owners from past in-person and digital events to identify the best speakers and evangelists in your organization and invite them to join the community.
+
+**Reward the Champions**. Many Champions participate for the opportunity to help others and for organizational recognition. Praise from leadership, special badges or titles, and the opportunities not available to the rest of the organization can be great incentives. Be sure to ask the champions themselves what they&#39;d like to get from participating.
+
+**Champion &quot;Office Hours&quot;.** Informal office hours are a fantastic way to compliment formal training. Solicit topics from your community and ask if members would like to host sessions or deliver tips and best practices. Include an IT professional to assist with any issues related to policy or configuration.
+
+**Library of Best Practices.** Record your Office Hours sessions and publish decks and hands to your community to build a library of Digital Speaker Best Practices. It&#39;s better to build the library over time and let the champions contribute than trying to create it all yourself!
