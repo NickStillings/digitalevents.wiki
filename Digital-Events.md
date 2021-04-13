@@ -38,9 +38,4 @@ We learned four critical things from a year of shifting all our flagship confere
 ![Diagram of a digital event planning cycle](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.digitalevents.5.runway.jpg)
 3. **Earn attention, Keep attention** - As we learned in the COVID-19 pandemic, back-to-back online meetings create real fatigue and impact wellness. Shorter content sessions with frequent are better. Downloadable deep-dive content and reference information for follow-up after the event can offset the shorter sessions.
 4. **Connect with your audience** – Leverage interstitial content and a &quot;hero stream&quot; to anchor the attendee experience can ensure a connection throughout the event, while social media, in-session chat and event communities can drive ongoing connection with the audience.
-
 ![Examples of Hero Stream and Interstitial Content](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.digitalevents.3.hero.jpg)
-
-Engagement happens before and after the actual event time with a Digital Event!
-
-![Diagram of a digital event planning cycle](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.digitalevents.5.runway.jpg)
