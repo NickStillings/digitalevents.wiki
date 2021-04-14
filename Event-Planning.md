@@ -25,6 +25,24 @@ Microsoft Lists are a great resource to keep everything in one spot – you can 
 - Manage the Lists app for Your Organization
 https://docs.microsoft.com/en-us/MicrosoftTeams/manage-lists-app
 
+***
+
+## Microsoft Planner
+
+Microsoft Planner (gradually being renamed to Microsoft To and Microsoft Tasks in Teams) lets you create Kanban boards using content-rich task cards with files, checklists, labels, and more. Adding an event plan to Microsoft Teams lets your event team check visual status charts and track accountabilities. A Digital Event Plan is comprised of content-rich task cards that contain expected elements like due dates and extra elements like color-coded labels and files.
+
+![Screenshot of Microsoft Planner](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.planning.3.planner.jpg)
+
+**Microsoft Planner Resources**
+
+* [Blog Post: Tasks in Microsoft Teams](https://techcommunity.microsoft.com/t5/planner-blog/tasks-in-microsoft-teams-is-now-generally-available/ba-p/1742611)
+
+* [Planner Help Center](https://support.office.com/planner)
+
+* [Use Planner in Microsoft Teams](https://support.microsoft.com/en-us/office/use-planner-in-microsoft-teams-62798a9f-e8f7-4722-a700-27dd28a06ee0)
+
+* [Microsoft Planner for IT Admins](https://docs.microsoft.com/en-us/office365/planner/planner-for-admins?redirectSourcePath=%252fen-us%252foffice%252f9652e4c7-48e3-4dad-9e71-0c783ec3d0f8) (Technical Documentation)
+
 
 ***
 
