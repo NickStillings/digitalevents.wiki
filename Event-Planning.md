@@ -51,7 +51,7 @@ With Microsoft Forms, you can create surveys, registration forms, and polls. You
 
 ![Screenshot of Microsoft Forms](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.planning.2.forms.jpg)
 
-Digital Event Use Cases for Microsoft Forms Include:
+**Digital Event Use Cases for Microsoft Forms:**
 
 - Attendee Registration
 - Session/Topic Proposal Submission
