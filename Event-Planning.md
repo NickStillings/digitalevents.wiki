@@ -1,0 +1,26 @@
+## Microsoft Lists: Single Source of Truth for Event Planners
+Coordinating content, speakers, and the schedule for a digital event requires working form a single source of truth as an event planner. Tracking event details, ensuring planning and preparation is complete, and managing details is critical to success. Agenda items and breakout sessions generate “session metadata” like descriptions, speaker bios, meeting links, and other information that you need to track.  
+
+Microsoft Lists are a great resource to keep everything in one spot – you can add columns to track status, sort, and filter views, and use formatting and rules to call attention to exceptions. The [Event Itinerary Template](https://support.microsoft.com/en-us/office/list-templates-in-microsoft-365-62f0e4cf-d55d-4f89-906f-4a34e036ded1 "Event Itinerary Template") in Microsoft Lists is designed for Event Organizers to manage and produce a digital event.  Microsoft Lists are modern SharePoint lists, they reside in SharePoint but have an improved UI and feature set. Create and share lists that help you track issues, assets, routines, contacts, inventory, and more.  
+
+![Screenshot of Microsoft Lists](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.planning.1.lists.jpg)
+
+**Microsoft Lists Resources**
+- Microsoft Lists Resource Center - https://aka.ms/mslists
+- Microsoft Lists Adoption Site - https://aka.ms/ListsAdoption
+- Lists Look Book - https://aka.ms/listslookbook
+- Microsoft Lists Home - https://aka.ms/ListsHome 
+
+**Microsoft Lists End User Training**
+- [Get Started with Microsoft Lists](https://support.microsoft.com/en-us/office/get-started-with-microsoft-lists-10b12560-fb20-471e-9258-773aec6a4a2f "Get Started with Microsoft Lists")
+- [Create a List from Scratch](https://support.microsoft.com/en-us/office/create-a-list-0d397414-d95f-41eb-addd-5e6eff41b083 "Create a List from Scratch")
+- [Create a List from a Template](https://support.microsoft.com/en-us/office/create-a-list-from-a-template-70b008a2-7a3d-4223-83d8-345e0313974d "Create a List from a Template")
+- [Create a List based in a spreadsheet](https://support.microsoft.com/en-us/office/create-a-list-based-on-a-spreadsheet-380cfeb5-6e14-438e-988a-c2b9bea574fa "Create a List based in a spreadsheet")
+
+**YouTube**
+- [First Look at Microsoft lists](https://youtu.be/plshQSoe_OY "First Look at Microsoft lists")
+- [How to Use Microsoft Lists (Kevin Stratvert)](https://youtu.be/xKQKw_hCqko "How to Use Microsoft Lists (Kevin Stratvert)")
+
+**Technical Documentation**
+- Manage the Lists app for Your Organization
+https://docs.microsoft.com/en-us/MicrosoftTeams/manage-lists-app
