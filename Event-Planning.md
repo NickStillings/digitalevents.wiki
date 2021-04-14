@@ -24,3 +24,25 @@ Microsoft Lists are a great resource to keep everything in one spot – you can 
 **Technical Documentation**
 - Manage the Lists app for Your Organization
 https://docs.microsoft.com/en-us/MicrosoftTeams/manage-lists-app
+
+
+***
+
+## Microsoft Forms: Easy Surveys and Polls
+With Microsoft Forms, you can create surveys, registration forms, and polls. You can invite others to respond using almost any web browser or mobile device, see real-time results as they're submitted, use built-in analytics to evaluate responses, and export results to Excel for additional analysis. Microsoft Forms submissions can also trigger Flows in Power Automate to automate event management processes.
+
+![Screenshot of Microsoft Forms](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.planning.2.forms.jpg)
+
+Digital Event Use Cases for Microsoft Forms Include:
+
+- Attendee Registration
+- Session/Topic Proposal Submission
+- Attendee Feedback
+- Interactive Surveys and Quizzes during Teams Meetings
+
+**Microsoft Forms Resources**
+
+- [Microsoft Forms Help and Learning](https://support.microsoft.com/en-us/forms "Microsoft Forms Help and Learning")
+- [Microsoft Forms Training](https://support.microsoft.com/en-us/office/create-a-new-form-or-quiz-3c39c220-e30e-401d-bb6f-c1861d5aea01 "Microsoft Forms Training")
+- [Power Automate Documentation](https://docs.microsoft.com/en-us/power-automate/?utm_source=flow-sidebar&utm_medium=web "Power Automate Documentation")
+- [Learning Pathway: Get started with Power Automate](https://docs.microsoft.com/en-us/learn/modules/get-started-flows/ "Learning Pathway: Get started with Power Automate")
