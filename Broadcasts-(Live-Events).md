@@ -1,39 +1,58 @@
 ### Microsoft 365 Live Events
-Live events enable anyone to create live and on-demand events that deliver compelling communications to employees, customers and partners. Events use video and interactive discussion across Teams, Stream, or Yammer and can be as simple, or as sophisticated as needed. Up to 10,000 attendees can participate in real-time from anywhere, on any device, or catch up later with powerful AI features that unlock the content of the event recording.
-
+Live events enable anyone to create live and on-demand events that deliver compelling communications to employees, customers and partners. Events use video and interactive discussion across Teams, Stream, or Yammer and can be as simple, or as sophisticated as needed. Up to 10,000 attendees can participate in real-time from anywhere, on any device, or catch up later with powerful AI features that unlock the content of the event recording.  
 
 ![Image of a Live Event](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.broadcast.1.livemeeting.gif)
 
 
-Live Event in Microsoft Teams | Live Event in Yammer | Live Event in Stream
---- | --- | ---
-![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.broadcast.2.livemeetingteams.jpg)| ![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.broadcast.2.livemeetingyam.jpg) | ![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.broadcast.2.livemeetingstream.jpg)
-
-
 Start at the [Virtual Event Guidance](https://adoption.microsoft.com/virtual-event-guidance/ "Virtual Event Guidance") for an overview of Live Events, organized by role. The [Live Event Technical Community](https://techcommunity.microsoft.com/t5/virtual-events-and-webinars/bd-p/TeamsVirtualEvents "Live Event Technical Community") is a forum on Microsoft's TechCommunity site moderated by MVPs to assit with Live Events and Teams webinars. The [Live Event Assistance Program (LEAP)](https://resources.techcommunity.microsoft.com/live-events/assistance/ "Live Event Assistance Program (LEAP)") is a basic consultation with Microsoft to help you more familiar with setting up and running a live event or be directly available during a live event to help if any questions or issues come up. [Live Event Reporting](https://aka.ms/TeamsLiveEventsReport "Live Event Reporting") is a Power BI report made by Stuart Rideout to aggregate Teams Live Event reporting.
 
-- Virtual Event Guidance - https://adoption.microsoft.com/virtual-event-guidance/
-
-- Live Event Technical Community - https://techcommunity.microsoft.com/t5/virtual-events-and-webinars/bd-p/TeamsVirtualEvents
-
-- Live Event Assistance Program - https://resources.techcommunity.microsoft.com/live-events/assistance
-
-- Live Event Reporting - https://aka.ms/TeamsLiveEventsReport
-
+- **Live Event Virtual Event Guidance** - https://adoption.microsoft.com/virtual-event-guidance/
+- **Live Event Technical Community** - https://techcommunity.microsoft.com/t5/virtual-events-and-webinars/bd-p/TeamsVirtualEvents
+- **Live Event Assistance Program** - https://resources.techcommunity.microsoft.com/live-events/assistance
+- **Live Event Reporting** - https://aka.ms/TeamsLiveEventsReport
 
 **Live Event Capacity**
-Live Event Capacity until June 30, 2021
+**Live Event Capacity until June 30, 2021**
+
 To continue help support our customers, through June 30, 2021, we extended limit increases for live events, including:
 - 20,000 attendees
 - 50 concurrent events can be hosted simultaneously across a tenant
 - 16 hour event duration per broadcast
 
-Live Event Capacity (after July 1 2021)
+**Live Event Capacity (after July 1 2021)**
+
 - 10,000 attendees
 - 20 concurrent events can be hosted simultaneously across a tenant
 - 4 hour event duration per broadcast
 
 Additionally, events for as many as 100,000 attendees for internal events in Stream or Yammer can be planned through the live events assistance program
+
+***
+
+### Microsoft 365 Live Events in Teams, Yammer, and Stream
+
+You can create a live event wherever your audience, team, or community resides, using Microsoft Stream, Microsoft Teams, or Yammer. Attendees receive notifications and can participate in real time, with high-definition (HD) video and interactive discussion, using web, mobile, or desktop apps. 
+
+For more details on the three different Live Event options, see https://docs.microsoft.com/en-us/stream/live-event-m365.
+
+Live Event in Microsoft Teams | Live Event in Yammer | Live Event in Stream
+--- | --- | ---
+![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.broadcast.2.livemeetingteams.jpg)| ![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.broadcast.2.livemeetingyam.jpg) | ![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.broadcast.2.livemeetingstream.jpg)
+
+- **Live Events in Teams** - If you want your audience to view the event in Microsoft Teams, or if you want to deliver a **public Live Event** for people outside your organization, you can create the events so your viewers can join and watch from Microsoft Teams. 
+- **Live Events in Yammer** - If the people you want to connect with in your organization are already in Yammer, and you'd like them to view the live event **embedded in a Yammer community** you can create the live event directly in Yammer where the viewers can participate in live discussion while watching the event directly in Yammer.
+- **Live Events in Stream** - If you want your viewers to watch in Microsoft Stream, or if you want to **embed your live event video** in another page, such as a SharePoint Intranet site, create your Live Event in Stream.
+
+**Technical Documentation**
+- Live Events in Microsoft Teams: 
+https://docs.microsoft.com/en-us/MicrosoftTeams/teams-live-events/what-are-teams-live-events
+- Live Events in Microsoft Stream: 
+https://docs.microsoft.com/en-us/stream/live-event-overview
+- Live Events in Microsoft Yammer: 
+https://docs.microsoft.com/en-us/yammer/manage-yammer-groups/yammer-live-events
+
+
+***
 
 
 ### Live Events End User Training
@@ -86,16 +105,7 @@ https://obsproject.com
 - [Build your live stream with Microsoft Teams NDI and OBS Studio](https://youtu.be/ngLfEVU46x0 "Build your live stream with Microsoft Teams NDI and OBS Studio")
 (His channel is a fantastic collection of tips on Teams, Live Events, Meetings, and More)
 
-### Technical Documentation
 
-- Live Events in Microsoft 365
-https://docs.microsoft.com/en-us/stream/live-event-m365
-- Live Events in Microsoft Teams
-https://docs.microsoft.com/en-us/MicrosoftTeams/teams-live-events/what-are-teams-live-events
-- Live Events in Microsoft Stream
-https://docs.microsoft.com/en-us/stream/live-event-overview
-- Live Events in Microsoft Yammer
-https://docs.microsoft.com/en-us/yammer/manage-yammer-groups/yammer-live-events
 - Microsoft 365 Live Event Assistance
 https://resources.techcommunity.microsoft.com/live-events/assistance/
 - eCDN Partners
