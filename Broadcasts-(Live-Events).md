@@ -7,6 +7,7 @@ Microsoft 365 Live Events are a simple live video streaming platform for broadca
 ![Image of a Live Event](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.broadcast.1.livemeeting.gif)
 
 **Producing a Live Event**
+
 When you schedule a Live Event, you select where the Live Event will be hosted (in Teams, Stream, or Yammer) and how you will produce it (using the Teams desktop client or an external encoder.) Scheduling the Live Event generates a link for attendees that you will need to send out. When you start the Live Event, a media stream is sent (from either the producer's Teams client or an external encoder) to Azure Media Services, where it is further encoded, transmitted across Microsoft's content delivery network, optionally optimized with an eCDN partner, and finally rendered in a player in Teams, Stream or Yammer for the attendees. 
 
 ![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.broadcast.3.livemeetingarch.jpg)
