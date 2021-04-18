@@ -28,8 +28,10 @@ To continue help support our customers, through June 30, 2021, we extended limit
 - 20 concurrent events can be hosted simultaneously across a tenant
 - 4 hour event duration per broadcast
 
-**Live Event Assistance Program**
-You can request capacity for as many as 100,000 attendees from your organization through Microsoft's [Live Event Assistance Program (LEAP)](https://resources.techcommunity.microsoft.com/live-events/assistance/). Visit the [LEAP](https://resources.techcommunity.microsoft.com/live-events/assistance/) site and complete the [Request Assistance](https://aka.ms/LiveEventAssist) form to get started.
+**Live Event Assistance Program - Up to 100K attendees**
+
+- You can request capacity for as many as 100,000 attendees from your organization through Microsoft's [Live Event Assistance Program (LEAP)](https://resources.techcommunity.microsoft.com/live-events/assistance/).
+- Visit the [LEAP](https://resources.techcommunity.microsoft.com/live-events/assistance/) site and complete the [Request Assistance](https://aka.ms/LiveEventAssist) form to get started.
 
 ***
 
