@@ -47,10 +47,7 @@ Start at the [Virtual Event Guidance](https://adoption.microsoft.com/virtual-eve
 - **Live Event Assistance Program** - https://resources.techcommunity.microsoft.com/live-events/assistance
 - **Live Event Reporting** - https://aka.ms/TeamsLiveEventsReport
 
-
-
-
-
+***
 
 ### Live Event Capacity
 
