@@ -1,4 +1,4 @@
-### Microsoft 365 Live Events
+### Microsoft 365 Live Events Overview
 **What is a Microsoft Live Event?**
 
 Microsoft 365 Live Events are a simple live video streaming platform for broadcast events in Microsoft 365.  They enable anyone to create live and on-demand events that deliver compelling communications to employees, customers and partners. Events use video and interactive discussion across Teams, Stream, or Yammer and can be as simple, or as sophisticated as needed. Up to 10,000 attendees can participate in real-time from anywhere, on any device, or catch up later with powerful AI features that unlock the content of the event recording.
@@ -6,9 +6,14 @@ Microsoft 365 Live Events are a simple live video streaming platform for broadca
 
 ![Image of a Live Event](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.broadcast.1.livemeeting.gif)
 
-How is a Live Event different from a Teams Meeting?
+**Producing a Live Event**
+When you schedule a Live Event, you select where the Live Event will be hosted (in Teams, Stream, or Yammer) and how you will produce it (using the Teams desktop client or an external encoder.) Scheduling the Live Event generates a link for attendees that you will need to send out. When you start the Live Event, a media stream is sent (from either the producer's Teams client or an external encoder) to Azure Media Services, where it is further encoded, transmitted across Microsoft's content delivery network, optionally optimized with an eCDN partner, and finally rendered in a player in Teams, Stream or Yammer for the attendees. 
+
+![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.broadcast.3.livemeetingarch.jpg)
 
 
+***
+# Getting Started with Live Events
 
 Start at the [Virtual Event Guidance](https://adoption.microsoft.com/virtual-event-guidance/ "Virtual Event Guidance") for an overview of Live Events, organized by role. The [Live Event Technical Community](https://techcommunity.microsoft.com/t5/virtual-events-and-webinars/bd-p/TeamsVirtualEvents "Live Event Technical Community") is a forum on Microsoft's TechCommunity site moderated by MVPs to assit with Live Events and Teams webinars. The [Live Event Assistance Program (LEAP)](https://resources.techcommunity.microsoft.com/live-events/assistance/ "Live Event Assistance Program (LEAP)") is a basic consultation with Microsoft to help you more familiar with setting up and running a live event or be directly available during a live event to help if any questions or issues come up. [Live Event Reporting](https://aka.ms/TeamsLiveEventsReport "Live Event Reporting") is a Power BI report made by Stuart Rideout to aggregate Teams Live Event reporting.
 
