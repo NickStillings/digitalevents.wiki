@@ -1,5 +1,8 @@
 ### Microsoft 365 Live Events
-Live events enable anyone to create live and on-demand events that deliver compelling communications to employees, customers and partners. Events use video and interactive discussion across Teams, Stream, or Yammer and can be as simple, or as sophisticated as needed. Up to 10,000 attendees can participate in real-time from anywhere, on any device, or catch up later with powerful AI features that unlock the content of the event recording.  
+**What is a Microsoft Live Event?**
+
+Microsoft 365 Live Events are a simple live video streaming platform for broadcast events in Microsoft 365.  They enable anyone to create live and on-demand events that deliver compelling communications to employees, customers and partners. Events use video and interactive discussion across Teams, Stream, or Yammer and can be as simple, or as sophisticated as needed. Up to 10,000 attendees can participate in real-time from anywhere, on any device, or catch up later with powerful AI features that unlock the content of the event recording.
+  
 
 ![Image of a Live Event](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.broadcast.1.livemeeting.gif)
 
@@ -25,7 +28,8 @@ To continue help support our customers, through June 30, 2021, we extended limit
 - 20 concurrent events can be hosted simultaneously across a tenant
 - 4 hour event duration per broadcast
 
-Additionally, events for as many as 100,000 attendees for internal events in Stream or Yammer can be planned through the live events assistance program
+**Live Event Assistance Program**
+You can request capacity for as many as 100,000 attendees from your organization through Microsoft's [Live Event Assistance Program (LEAP)](https://resources.techcommunity.microsoft.com/live-events/assistance/). Visit the [LEAP](https://resources.techcommunity.microsoft.com/live-events/assistance/) site and complete the [Request Assistance](https://aka.ms/LiveEventAssist) form to get started.
 
 ***
 
