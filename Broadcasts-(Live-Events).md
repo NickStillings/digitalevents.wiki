@@ -47,7 +47,13 @@ Start at the [Virtual Event Guidance](https://adoption.microsoft.com/virtual-eve
 - **Live Event Assistance Program** - https://resources.techcommunity.microsoft.com/live-events/assistance
 - **Live Event Reporting** - https://aka.ms/TeamsLiveEventsReport
 
-**Live Event Capacity**
+
+
+
+
+
+### Live Event Capacity
+
 **Live Event Capacity until June 30, 2021**
 
 To continue help support our customers, through June 30, 2021, we extended limit increases for live events, including:
