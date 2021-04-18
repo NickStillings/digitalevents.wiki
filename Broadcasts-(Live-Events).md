@@ -32,12 +32,9 @@ Live Event in Microsoft Teams | Live Event in Yammer | Live Event in Stream
 - **Live Events in Stream** - If you want your viewers to watch in Microsoft Stream, or if you want to **embed your live event video** in another page, such as a SharePoint Intranet site, create your Live Event in Stream.
 
 **Technical Documentation**
-- Live Events in Microsoft Teams: 
-https://docs.microsoft.com/en-us/MicrosoftTeams/teams-live-events/what-are-teams-live-events
-- Live Events in Microsoft Stream: 
-https://docs.microsoft.com/en-us/stream/live-event-overview
-- Live Events in Microsoft Yammer: 
-https://docs.microsoft.com/en-us/yammer/manage-yammer-groups/yammer-live-events
+- [Live Events in Microsoft Teams Technical Documentation](https://docs.microsoft.com/en-us/MicrosoftTeams/teams-live-events/what-are-teams-live-events)
+- [Live Events in Microsoft Stream Technical Documentation](https://docs.microsoft.com/en-us/stream/live-event-overview)
+- [Live Events in Yammer Technical Documentation](https://docs.microsoft.com/en-us/yammer/manage-yammer-groups/yammer-live-events)
 
 ***
 
