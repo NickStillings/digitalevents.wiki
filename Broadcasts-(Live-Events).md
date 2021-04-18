@@ -38,17 +38,6 @@ Live Event in Microsoft Teams | Live Event in Yammer | Live Event in Stream
 
 ***
 
-### Getting Started with Live Events
-
-Start at the [Virtual Event Guidance](https://adoption.microsoft.com/virtual-event-guidance/ "Virtual Event Guidance") for an overview of Live Events, organized by role. The [Live Event Technical Community](https://techcommunity.microsoft.com/t5/virtual-events-and-webinars/bd-p/TeamsVirtualEvents "Live Event Technical Community") is a forum on Microsoft's TechCommunity site moderated by MVPs to assit with Live Events and Teams webinars. The [Live Event Assistance Program (LEAP)](https://resources.techcommunity.microsoft.com/live-events/assistance/ "Live Event Assistance Program (LEAP)") is a basic consultation with Microsoft to help you more familiar with setting up and running a live event or be directly available during a live event to help if any questions or issues come up. [Live Event Reporting](https://aka.ms/TeamsLiveEventsReport "Live Event Reporting") is a Power BI report made by Stuart Rideout to aggregate Teams Live Event reporting.
-
-- **Live Event Virtual Event Guidance** - https://adoption.microsoft.com/virtual-event-guidance/
-- **Live Event Technical Community** - https://techcommunity.microsoft.com/t5/virtual-events-and-webinars/bd-p/TeamsVirtualEvents
-- **Live Event Assistance Program** - https://resources.techcommunity.microsoft.com/live-events/assistance
-- **Live Event Reporting** - https://aka.ms/TeamsLiveEventsReport
-
-***
-
 ### Live Event Capacity
 
 **Live Event Capacity until June 30, 2021**
@@ -69,6 +58,16 @@ To continue help support our customers, through June 30, 2021, we extended limit
 - You can request capacity for as many as 100,000 attendees from your organization through Microsoft's [Live Event Assistance Program (LEAP)](https://resources.techcommunity.microsoft.com/live-events/assistance/).
 - Visit the [LEAP](https://resources.techcommunity.microsoft.com/live-events/assistance/) site and complete the [Request Assistance](https://aka.ms/LiveEventAssist) form to get started.
 
+***
+
+### Getting Started with Live Events
+
+Start at the [Virtual Event Guidance](https://adoption.microsoft.com/virtual-event-guidance/ "Virtual Event Guidance") for an overview of Live Events, organized by role. The [Live Event Technical Community](https://techcommunity.microsoft.com/t5/virtual-events-and-webinars/bd-p/TeamsVirtualEvents "Live Event Technical Community") is a forum on Microsoft's TechCommunity site moderated by MVPs to assit with Live Events and Teams webinars. The [Live Event Assistance Program (LEAP)](https://resources.techcommunity.microsoft.com/live-events/assistance/ "Live Event Assistance Program (LEAP)") is a basic consultation with Microsoft to help you more familiar with setting up and running a live event or be directly available during a live event to help if any questions or issues come up. [Live Event Reporting](https://aka.ms/TeamsLiveEventsReport "Live Event Reporting") is a Power BI report made by Stuart Rideout to aggregate Teams Live Event reporting.
+
+- **Live Event Virtual Event Guidance** - https://adoption.microsoft.com/virtual-event-guidance/
+- **Live Event Technical Community** - https://techcommunity.microsoft.com/t5/virtual-events-and-webinars/bd-p/TeamsVirtualEvents
+- **Live Event Assistance Program** - https://resources.techcommunity.microsoft.com/live-events/assistance
+- **Live Event Reporting** - https://aka.ms/TeamsLiveEventsReport
 
 
 ***
