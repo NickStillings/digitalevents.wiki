@@ -1,14 +1,18 @@
 What are Teams Webinars
 Webinars are Teams Meetings with new capabilities to help manage public webinars and seminars. When scheduling a Teams Meeting you can now enable it for webinar capabilities with the following:
 
-- **Registration and Attendee Reporting** - You can add a custom attendee registration page to your meeting to manage attendance. You'll send the registration link to attendees instead of inviting them to the Taams Meeting.  Following registration, attendees automatically receive an email confirmation with an iCalendar file, and a Join Meeting link to join the webinar.
+**1. Registration and Attendee Reporting**
+You can add a custom attendee registration page to your meeting to manage attendance. You'll send the registration link to attendees instead of inviting them to the Taams Meeting.  Following registration, attendees automatically receive an email confirmation with an iCalendar file, and a Join Meeting link to join the webinar.
 
 ![Animation of Webinar Features](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.webinar.1.registration.gif)
 
-- **Meeting Scale **- Interactive teams meeting limits are increasing from 300 to 1000 attendees in H1CY2021. A Teams Meeting will be able to have to up 1,000 people (you'll want to enable meeting options and host controls below) in a default meeting. You can also turn on view-only "overflow" which places up to 10,000 attendees in a view-only experience to minimize interruptions. The first 1000 attendees join the meeting; attendees 1,001 - 10,000 receive a prompt that they will be in view-only mode. They will not have access to meeting chat, reactions, raise hand, or other interactivity, but can view the meeting audio and video. 
+**2. Meeting Capacity**
+Interactive teams meeting limits are increasing from 300 to 1000 attendees in H1CY2021. A Teams Meeting will be able to have to up 1,000 people (you'll want to enable meeting options and host controls below) in a default meeting. You can also turn on view-only "overflow" which places up to 10,000 attendees in a view-only experience to minimize interruptions. The first 1000 attendees join the meeting; attendees 1,001 - 10,000 receive a prompt that they will be in view-only mode. They will not have access to meeting chat, reactions, raise hand, or other interactivity, but can view the meeting audio and video. 
 
-- **Host controls** - Additional controls under Meeting Options allow the meeting host to enable a Meeting lobby, turn off video and audio on attendee's behalf; turn off meeting chat; Create invite-only meeting; require registration; and promote attendees to Presenter
+**3. Moderator controls**
+Additional controls under Meeting Options allow the meeting host to enable a Meeting lobby, turn off video and audio on attendee's behalf; turn off meeting chat; Create invite-only meeting; require registration; and promote attendees to Presenter
 
 ![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.webinar.3.options.jpg)
 
-**Presenter Experience** - New Presenter Mode includes standout, reporter and side by side views that integrate a presenter's webcam with their shared content. The new PowerPoint Live to enables attendee interactive experiences with PowerPoint decks shared in the meeting, including high contrast mode for accessibility.
+**4. Presenter Experience**
+New Presenter Mode includes standout, reporter and side by side views that integrate a presenter's webcam with their shared content. The new PowerPoint Live to enables attendee interactive experiences with PowerPoint decks shared in the meeting, including high contrast mode for accessibility.
