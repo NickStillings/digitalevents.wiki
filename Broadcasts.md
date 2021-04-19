@@ -1,4 +1,4 @@
-### Microsoft 365 Live Events Overview
+### Media Broadcasts with Microsoft 365 Live Events
 **What is a Microsoft Live Event?**
 
 Microsoft 365 Live Events are a simple live video streaming platform for broadcast events in Microsoft 365.  They enable anyone to create live and on-demand events that deliver compelling communications to employees, customers and partners. Events use video and interactive discussion across Teams, Stream, or Yammer and can be as simple, or as sophisticated as needed. Up to 10,000 attendees can participate in real-time from anywhere, on any device, or catch up later with powerful AI features that unlock the content of the event recording.
