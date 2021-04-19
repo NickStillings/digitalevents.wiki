@@ -33,14 +33,18 @@ In the late spring of 2020, Microsoft hosted their annual Build conference as a 
 
 We learned four critical things from a year of shifting all our flagship conferences and events to a digital experience:
 
-1. **Don&#39;t Translate, Remake** - Don&#39;t attempting to deliver a traditional in-person event virtually by assuming the only change will be to shift from conference center breakout rooms to online meetings. Because the space between presenter and attendee has compressed from venue hall to laptop distance, digital events are more intimate, more authentic, and require a different approach to ensure success.
+### 1. **Don&#39;t Translate, Remake**
+ - Don&#39;t attempting to deliver a traditional in-person event virtually by assuming the only change will be to shift from conference center breakout rooms to online meetings. Because the space between presenter and attendee has compressed from venue hall to laptop distance, digital events are more intimate, more authentic, and require a different approach to ensure success.
 
-2. **Re-think your runway** - With a virtual event, there are no travel and entertainment costs for attendees, and as a result no &quot;cost&quot; to attending the event early. The attendee experience and engagement begin before the actual digital event begins, and continue after. Your digital event platform should include a toolset that allows engagement outside the timeframe of your actual event.
+### 2. **Re-think your runway**
+With a virtual event, there are no travel and entertainment costs for attendees, and as a result no &quot;cost&quot; to attending the event early. The attendee experience and engagement begin before the actual digital event begins, and continue after. Your digital event platform should include a toolset that allows engagement outside the timeframe of your actual event.
 
 ![Diagram of a digital event planning cycle](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.digitalevents.5.runway.jpg)
 
-3. **Earn attention, Keep attention** - As we learned in the COVID-19 pandemic, back-to-back online meetings create real fatigue and impact wellness. Shorter content sessions with frequent are better. Downloadable deep-dive content and reference information for follow-up after the event can offset the shorter sessions.
+### 3. **Earn attention, Keep attention**
+As we learned in the COVID-19 pandemic, back-to-back online meetings create real fatigue and impact wellness. Shorter content sessions with frequent are better. Downloadable deep-dive content and reference information for follow-up after the event can offset the shorter sessions.
 
-4. **Connect with your audience** – Leverage interstitial content and a &quot;hero stream&quot; to anchor the attendee experience can ensure a connection throughout the event, while social media, in-session chat and event communities can drive ongoing connection with the audience.
+### 4. **Connect with your audience**
+Leverage interstitial content and a &quot;hero stream&quot; to anchor the attendee experience can ensure a connection throughout the event, while social media, in-session chat and event communities can drive ongoing connection with the audience.
 
 ![Examples of Hero Stream and Interstitial Content](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.digitalevents.3.hero.jpg)
