@@ -17,6 +17,12 @@ Additional controls under Meeting Options allow the meeting host to enable a Mee
 **4. Presenter Experience**
 New Presenter Mode includes standout, reporter and side by side views that integrate a presenter's webcam with their shared content. The new PowerPoint Live to enables attendee interactive experiences with PowerPoint decks shared in the meeting, including high contrast mode for accessibility.
 
+**Presenter Mode - Coming H1CY2021 to All Teams Meetings**
+Use Presenter mode to step up the production level of your presentations and customize how your video feed and content appear to your audience. Our first mode, Standout, shows your video feed as a silhouette in front of the shared content. Reporter places content as a visual aid above your shoulder just like a news story. Side-by-side displays your video feed next to your content. 
+
 ![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.webinar.4.presentermode.gif)
+
+**PowerPoint Live in Microsoft Teams - Available in All Teams Meetings**
+PowerPoint Live in Teams gives presenters control and confidence, while providing a more interactive and inclusive experience to your audience. As a presenter, you can now lead meetings with a single view of your notes, slides, meeting chat, and participants. Attendees can also personalize their experience by navigating the content at their own pace or using the screen reader to consume content, allowing people with vision disabilities to follow along with the presentation more easily. 
 
 ![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.webinar.5.powerpointlive.gif)
