@@ -1,4 +1,18 @@
-### What are Teams Webinars
+## Microsoft Teams Webinar Resources
+
+**New Capabilities Announced at Microsoft Ignite March 2021**
+- [Teams Meetings Capabilities](https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-microsoft-ignite-2021/ba-p/2118226#meetings "What's New in Teams Meetings"): Dynamic View, View Switcher, Presenter Mode, PowerPoint Live, Live Reactions (Ignite 2021 Announcement)
+- [Teams Webinar Capabilities](https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-microsoft-ignite-2021/ba-p/2118226#meetings "Teams Webinar Capabilities"): Attendee Registration, Email Confirmation, 1000 Person Meetings, 20,000 Person "overflow", Attendee Reporting, Dynamics Marketing Integration  (Ignite 2021 Announcement)
+
+**Product Demonstrations**
+- [Microsoft Mechanics: Host Webinars in Teams](https://youtu.be/Q7ptat6LoVc "Microsoft Mechanics: Host Webinars in Teams")
+- [Microsoft Ignite: Webinars with Microsoft Teams](https://myignite.microsoft.com/sessions/93c7b136-8d3b-4135-8374-966ee16986fb?source=sessions "Microsoft Ignite: Webinars with Microsoft Teams")
+
+**Resources**
+- [Virtual Event Technical Community](https://techcommunity.microsoft.com/t5/virtual-events-and-webinars/bd-p/TeamsVirtualEvents "Virtual Event Technical Community")
+
+
+## What are Teams Webinars
 Webinars are Teams Meetings with new capabilities to help manage public webinars and seminars. When scheduling a Teams Meeting you can now enable it for webinar capabilities with the following:
 
 **1. Registration and Attendee Reporting**
