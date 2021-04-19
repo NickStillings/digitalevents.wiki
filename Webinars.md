@@ -12,7 +12,7 @@ Interactive teams meeting limits are increasing from 300 to 1000 attendees in H1
 **3. Moderator controls**
 Additional controls under Meeting Options allow the meeting host to enable a Meeting lobby, turn off video and audio on attendee's behalf; turn off meeting chat; Create invite-only meeting; require registration; and promote attendees to Presenter
 
-![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.webinar.3.options.jpg)
+![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.webinar.3.optionsa.jpg)
 
 **4. Presenter Experience**
 New Presenter Mode includes standout, reporter and side by side views that integrate a presenter's webcam with their shared content. The new PowerPoint Live to enables attendee interactive experiences with PowerPoint decks shared in the meeting, including high contrast mode for accessibility.
