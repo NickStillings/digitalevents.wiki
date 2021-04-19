@@ -1,4 +1,4 @@
-What are Teams Webinars
+### What are Teams Webinars
 Webinars are Teams Meetings with new capabilities to help manage public webinars and seminars. When scheduling a Teams Meeting you can now enable it for webinar capabilities with the following:
 
 **1. Registration and Attendee Reporting**
