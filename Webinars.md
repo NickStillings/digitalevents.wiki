@@ -1,7 +1,8 @@
 ## Microsoft Teams Webinar Resources
 
 **New Capabilities Announced at Microsoft Ignite March 2021**
-- [Teams Meetings Capabilities](https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-microsoft-ignite-2021/ba-p/2118226#meetings "What's New in Teams Meetings"): Dynamic View, View Switcher, Presenter Mode, PowerPoint Live, Live Reactions (Ignite 2021 Announcement)
+- [Teams Meetings Capabilities](https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-microsoft-ignite-2021/ba-p/2118226#meetings "What's New in Teams Meetings"): Dynamic View, View Switcher, Presenter Mode, PowerPoint Live, Live Reactions
+
 - [Teams Webinar Capabilities](https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-microsoft-ignite-2021/ba-p/2118226#meetings "Teams Webinar Capabilities"): Attendee Registration, Email Confirmation, 1000 Person Meetings, 20,000 Person "overflow", Attendee Reporting, Dynamics Marketing Integration  (Ignite 2021 Announcement)
 
 **Product Demonstrations**
