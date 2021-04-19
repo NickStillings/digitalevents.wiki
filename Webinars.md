@@ -16,3 +16,7 @@ Additional controls under Meeting Options allow the meeting host to enable a Mee
 
 **4. Presenter Experience**
 New Presenter Mode includes standout, reporter and side by side views that integrate a presenter's webcam with their shared content. The new PowerPoint Live to enables attendee interactive experiences with PowerPoint decks shared in the meeting, including high contrast mode for accessibility.
+
+![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.webinar.4.presentermode.gif)
+
+![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.webinar.5.powerpointlive.gif)
