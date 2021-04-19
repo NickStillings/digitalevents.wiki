@@ -40,6 +40,7 @@ We learned four critical things from a year of shifting all our flagship confere
 **2. Re-think your runway**
 - With a virtual event, there are no travel and entertainment costs for attendees, and as a result no &quot;cost&quot; to attending the event early. 
 - The attendee experience and engagement begin before the actual digital event begins, and continue after. Your digital event platform should include a toolset that allows engagement outside the timeframe of your actual event.
+
 ![Diagram of a digital event planning cycle](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.digitalevents.5.runway.jpg)
 
 **3. Earn attention, Keep attention**
@@ -48,4 +49,5 @@ We learned four critical things from a year of shifting all our flagship confere
 
 **4. Connect with your audience**
 - Leverage interstitial content and a &quot;hero stream&quot; to anchor the attendee experience can ensure a connection throughout the event, while social media, in-session chat and event communities can drive ongoing connection with the audience.
+
 ![Examples of Hero Stream and Interstitial Content](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.digitalevents.3.hero.jpg)
