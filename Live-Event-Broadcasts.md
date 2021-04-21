@@ -71,6 +71,29 @@ Start at the [Virtual Event Guidance](https://adoption.microsoft.com/virtual-eve
 
 
 ***
+### Advanced Production
+
+![Advanced production workflow](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.broadcast.4.advancedprod.jpg)
+
+**NewTek NDI™**
+- NewTek NDI Applications
+https://www.newtek.com/ndi/applications
+- [Microsoft Technical Documentation - Use NDI in Teams](https://docs.microsoft.com/en-US/microsoftteams/use-ndi-in-meetings "- Microsoft Documentation - Use NDI in Teams")
+- [NewTek Technical Documentation: Enabling NDI in Teams](https://support.newtek.com/hc/en-us/articles/360055420373-Microsoft-Teams-how-to-enable-NDI "NewTek Documentation: Enabling NDI in Teams")
+- [Microsoft Support - Broadcasting audio and video from Teams with NDI technology](https://support.microsoft.com/en-us/office/broadcasting-audio-and-video-from-teams-with-ndi-technology-e91a0adb-96b9-4dca-a2cd-07181276afa3 "Broadcasting audio and video from Teams with NDI technology")
+
+**OBS Studio®️**
+- Open Broadcaster Software®️
+https://obsproject.com
+- [Live Events with OBS](https://resources.techcommunity.microsoft.com/live-event-with-obs/ "Live Events with OBS")
+- [Collab 365: Using OBS Studio with Microsoft Teams](https://collab365.com/using-obs-studio-with-microsoft-teams/ "Collab 365: Using OBS Studio with Microsoft Teams")
+
+**John Moore YouTube Channel**
+- [Build your live stream with Microsoft Teams NDI and OBS Studio](https://youtu.be/ngLfEVU46x0 "Build your live stream with Microsoft Teams NDI and OBS Studio")
+(His channel is a fantastic collection of tips on Teams, Live Events, Meetings, and More)
+
+***
+
 
 
 ### Live Events End User Training
@@ -104,24 +127,7 @@ Start at the [Virtual Event Guidance](https://adoption.microsoft.com/virtual-eve
 2. [Schedule the Live Event in Stream](https://docs.microsoft.com/en-us/stream/live-create-event#schedule-the-live-event)
 3. [Stream your Live Event in Microsoft Stream](https://docs.microsoft.com/en-us/stream/live-create-event#stream-your-live-event)
 
-### Advanced Production
 
-**NewTek NDI™**
-- NewTek NDI Applications
-https://www.newtek.com/ndi/applications
-- [Microsoft Technical Documentation - Use NDI in Teams](https://docs.microsoft.com/en-US/microsoftteams/use-ndi-in-meetings "- Microsoft Documentation - Use NDI in Teams")
-- [NewTek Technical Documentation: Enabling NDI in Teams](https://support.newtek.com/hc/en-us/articles/360055420373-Microsoft-Teams-how-to-enable-NDI "NewTek Documentation: Enabling NDI in Teams")
-- [Microsoft Support - Broadcasting audio and video from Teams with NDI technology](https://support.microsoft.com/en-us/office/broadcasting-audio-and-video-from-teams-with-ndi-technology-e91a0adb-96b9-4dca-a2cd-07181276afa3 "Broadcasting audio and video from Teams with NDI technology")
-
-**OBS Studio®️**
-- Open Broadcaster Software®️
-https://obsproject.com
-- [Live Events with OBS](https://resources.techcommunity.microsoft.com/live-event-with-obs/ "Live Events with OBS")
-- [Collab 365: Using OBS Studio with Microsoft Teams](https://collab365.com/using-obs-studio-with-microsoft-teams/ "Collab 365: Using OBS Studio with Microsoft Teams")
-
-**John Moore YouTube Channel**
-- [Build your live stream with Microsoft Teams NDI and OBS Studio](https://youtu.be/ngLfEVU46x0 "Build your live stream with Microsoft Teams NDI and OBS Studio")
-(His channel is a fantastic collection of tips on Teams, Live Events, Meetings, and More)
 
 
 - Microsoft 365 Live Event Assistance
