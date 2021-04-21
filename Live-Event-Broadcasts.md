@@ -129,13 +129,3 @@ https://obsproject.com
 1. [How to Create a Live Event in Microsoft Stream](https://docs.microsoft.com/en-us/stream/live-create-event)
 2. [Schedule the Live Event in Stream](https://docs.microsoft.com/en-us/stream/live-create-event#schedule-the-live-event)
 3. [Stream your Live Event in Microsoft Stream](https://docs.microsoft.com/en-us/stream/live-create-event#stream-your-live-event)
-
-
-
-
-- Microsoft 365 Live Event Assistance
-https://resources.techcommunity.microsoft.com/live-events/assistance/
-
-- Live Event with OBS
-https://resources.techcommunity.microsoft.com/live-event-with-obs/
-- Setting Up Other External Encoders
