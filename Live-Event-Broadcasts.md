@@ -67,7 +67,8 @@ Start at the [Virtual Event Guidance](https://adoption.microsoft.com/virtual-eve
 - **Live Event Virtual Event Guidance** - https://adoption.microsoft.com/virtual-event-guidance/
 - **Live Event Technical Community** - https://techcommunity.microsoft.com/t5/virtual-events-and-webinars/bd-p/TeamsVirtualEvents
 - **Live Event Assistance Program** - https://resources.techcommunity.microsoft.com/live-events/assistance
-- **Live Event Reporting** - https://aka.ms/TeamsLiveEventsReport
+- **Live Event Reporting** - https://aka.ms/TeamsLiveEventsReport\
+= **Live Event eCDN Partners ** - https://docs.microsoft.com/en-us/stream/ecdn
 
 
 ***
@@ -87,6 +88,7 @@ https://www.newtek.com/ndi/applications
 - Open Broadcaster Software®️
 https://obsproject.com
 - [Live Events with OBS](https://resources.techcommunity.microsoft.com/live-event-with-obs/ "Live Events with OBS")
+- [Live Events with other encoders]https://docs.microsoft.com/en-us/stream/live-encoder-setup/ "Live Events with Other Encoders")
 - [Collab 365: Using OBS Studio with Microsoft Teams](https://collab365.com/using-obs-studio-with-microsoft-teams/ "Collab 365: Using OBS Studio with Microsoft Teams")
 
 **John Moore YouTube Channel**
@@ -133,9 +135,7 @@ https://obsproject.com
 
 - Microsoft 365 Live Event Assistance
 https://resources.techcommunity.microsoft.com/live-events/assistance/
-- eCDN Partners
-https://docs.microsoft.com/en-us/stream/ecdn
+
 - Live Event with OBS
 https://resources.techcommunity.microsoft.com/live-event-with-obs/
 - Setting Up Other External Encoders
-https://docs.microsoft.com/en-us/stream/live-encoder-setup
