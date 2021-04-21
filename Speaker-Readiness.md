@@ -32,6 +32,18 @@ Additional live, online training classes designed to get up and running with Tea
 
 
 
+***
+
+##  Digital Event Speaker Champion Management Platform
+
+The Microsoft 365 Champion Management Platform is a toolkit designed to help you manage, scale, and inspire your champions to achieve more. It's is built leveraging SharePoint framework and loaded directly into a channel within Microsoft Teams. You can load it to an existing champion team or deploy a new team template specifically for champions and load the solution there.
+
+![Screenshot of Champions Community](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.speaker.5.leaderboard.jpg)
+
+* **Champions Platform Overview** - https://adoption.microsoft.com/* champion-management-platform/
+* **Champions Platform Deployment** - https://github.com/OfficeDev/microsoft-teams-apps-champion-management
+* **Deployment Overview Video w/Stuart Rideout** - https://youtu.be/ils7vA1PUz4
+* **Customization Overview Video w/Stuart Rideout** - https://youtu.be/ils7vA1PUz4
 
 ***
 
