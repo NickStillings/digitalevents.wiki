@@ -72,6 +72,7 @@ Start at the [Virtual Event Guidance](https://adoption.microsoft.com/virtual-eve
 
 ***
 ### Advanced Production
+You can deliver highly produced events using additional tools. Example scenarios can include executive panels, internal or public conferences and events that include pre-recorded content, or multiple remote presenters with a single host as you might see on the nightly news. 
 
 ![Advanced production workflow](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.broadcast.4.advancedprod.jpg)
 
