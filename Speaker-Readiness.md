@@ -49,6 +49,10 @@ The Microsoft 365 Champion Management Platform is a toolkit designed to help you
 
 ## Digital Event Speaker Champions Community
 
+* **Champions Role Guide** - https://adoption.microsoft.com/roles/champion/
+* **Teams Day in the Life Guides** - https://adoption.microsoft.com/day-in-the-life-guides
+* **Join the Microsoft 365 Champion Program** - https://adoption.microsoft.com/become-a-champion
+
 Champions can help reduce the strain on resources of the core IT services team. They&#39;re primarily motivated by helping others and help drive education and best practices. A Champion Community is interested in helping others master the art of speaking and presenting digitally. It&#39;s likely you have people within your organization today who are already adept at preparing and delivering content in digital events. Bring them together in a Digital Event Speaker Champion&#39;s Community.
 
 ![Screenshot of a Champions Community](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.speaker.4.champion.jpg)
