@@ -19,7 +19,7 @@ Presentation skills are critical in the hybrid work environment, with more meeti
 
 ***
 
-## Instructor-led Training for Effective Meetings## 
+## Instructor-led Training for Effective Meetings
 
 Learn how to make your meetings more engaging, productive, and meaningful:
 
