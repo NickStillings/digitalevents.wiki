@@ -1,7 +1,9 @@
 ## Teams Apps for Meetings
-- [Poll Attendees during a Meeting](https://support.microsoft.com/en-us/office/poll-attendees-during-a-teams-meeting-9923b7d4-ea97-4aa2-b8b8-b45fefe7d454 "Poll Attendees during a Meeting")
+Microsoft Teams Apps for Meetings are applications from Microsoft and third parties that integrate directly into Teams meetings and webinars.  You can use apps to make your meetings more visually engaging and effective. Virtual events are more than meetings, they’re experiences that start before and continue after.  Microsoft Teams apps for meetings help you connect with participants and get the most out of the virtual event experience.
+
 - [Teams Apps for Meetings](https://www.microsoft.com/en-us/microsoft-teams/meetings-apps "Teams Apps for Meetings") (List of Apps)
 - [Using Microsoft Teams apps for meetings](https://youtu.be/nKAy5rNDus4 "Using Microsoft Teams apps for meetings") (YouTube Overview)
+- [Poll Attendees during a Meeting](https://support.microsoft.com/en-us/office/poll-attendees-during-a-teams-meeting-9923b7d4-ea97-4aa2-b8b8-b45fefe7d454 "Poll Attendees during a Meeting") (Good 'getting started' app that's simple and included)
 
 ## SharePoint Spaces Resources
 SharePoint spaces is a web-based, immersive platform, which lets you create and share, secure and extensible mixed reality experiences. Add a new dimension to your intranet by using 2- and 3D web parts to create your mixed reality vision.
