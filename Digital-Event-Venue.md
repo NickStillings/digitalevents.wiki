@@ -12,7 +12,7 @@ SharePoint spaces is a web-based, immersive platform, which lets you create and 
 
 **Digital Events with SharePoint Spaces - Examples**
 - [Virtual Events using Sharepoint Spaces](http://aka.ms/SharePointSpacesVirtualConference) - Blog from Microsoft Life Sciences
-- [Virtual Facilities Tour with SharePoint Spaces](https://techcommunity.microsoft.com/t5/healthcare-and-life-sciences/create-a-microsoft-teams-virtual-facilities-tour-with-sharepoint/ba-p/1379742)
+- [Virtual Facilities Tour with SharePoint Spaces](https://techcommunity.microsoft.com/t5/healthcare-and-life-sciences/create-a-microsoft-teams-virtual-facilities-tour-with-sharepoint/ba-p/1379742) - Blog and walkthru demo
 
 
 **Overview**
