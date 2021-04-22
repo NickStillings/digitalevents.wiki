@@ -6,11 +6,12 @@
 ## SharePoint Spaces Resources
 SharePoint spaces is a web-based, immersive platform, which lets you create and share, secure and extensible mixed reality experiences. Add a new dimension to your intranet by using 2- and 3D web parts to create your mixed reality vision.
 
-**Digital Events with SharePoint Spaces**
-- Virtual Events using SharePoint Spaces
-http://aka.ms/SharePointSpacesVirtualConference
-- Virtual Facilities Tour with SharePoint Spaces
-https://techcommunity.microsoft.com/t5/healthcare-and-life-sciences/create-a-microsoft-teams-virtual-facilities-tour-with-sharepoint/ba-p/1379742
+![Screenshot of SharePoint Spaces](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.venue.1.spaces.jpg)
+
+**Digital Events with SharePoint Spaces - Examples**
+- [Virtual Events using Sharepoint Spaces](http://aka.ms/SharePointSpacesVirtualConference) - Blog from Microsoft Life Sciences
+- [Virtual Facilities Tour with SharePoint Spaces](https://techcommunity.microsoft.com/t5/healthcare-and-life-sciences/create-a-microsoft-teams-virtual-facilities-tour-with-sharepoint/ba-p/1379742)
+
 
 **Overview**
 - Explore SharePoint Spaces
