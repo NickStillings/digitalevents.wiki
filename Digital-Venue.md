@@ -1,15 +1,4 @@
-## Teams Apps for Meetings
-Microsoft Teams Apps for Meetings are applications from Microsoft and third parties that integrate directly into Teams meetings and webinars.  You can use apps to make your meetings more visually engaging and effective. Virtual events are more than meetings, they’re experiences that start before and continue after.  
-
-![screenshot of Teams apps for meetings](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.venue.2.apps.jpg)
-
-Microsoft Teams apps for meetings help you connect with participants and get the most out of the virtual event experience.
-
-- [Teams Apps for Meetings](https://www.microsoft.com/en-us/microsoft-teams/meetings-apps "Teams Apps for Meetings") (List of Apps)
-- [Using Microsoft Teams apps for meetings](https://youtu.be/nKAy5rNDus4 "Using Microsoft Teams apps for meetings") (YouTube Overview)
-- [Poll Attendees during a Meeting](https://support.microsoft.com/en-us/office/poll-attendees-during-a-teams-meeting-9923b7d4-ea97-4aa2-b8b8-b45fefe7d454 "Poll Attendees during a Meeting") (Good 'getting started' app that's simple and included)
-
-## SharePoint Spaces Resources
+## SharePoint Spaces
 SharePoint spaces is a web-based, immersive platform, which lets you create and share, secure and extensible mixed reality experiences. Add a new dimension to your intranet by using 2- and 3D web parts to create your mixed reality vision.
 
 ![Screenshot of SharePoint Spaces](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.venue.1.spaces.jpg)
@@ -37,3 +26,16 @@ Start Here: [Getting Started with SharePoint Spaces](https://support.microsoft.c
 6. [Recommendations and best practices](https://support.microsoft.com/en-us/office/sharepoint-spaces-recommendations-and-best-practices-f80459fe-aba3-48f3-a88a-4d5570d9cede)
 7. [Device support for SharePoint spaces](https://support.microsoft.com/en-us/office/device-support-for-sharepoint-spaces-dad2a35b-46cc-42a6-9474-a5c68b094f2e)
 
+
+***
+
+## Teams Apps for Meetings
+Microsoft Teams Apps for Meetings are applications from Microsoft and third parties that integrate directly into Teams meetings and webinars.  You can use apps to make your meetings more visually engaging and effective. Virtual events are more than meetings, they’re experiences that start before and continue after.  
+
+![screenshot of Teams apps for meetings](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.venue.2.apps.jpg)
+
+Microsoft Teams apps for meetings help you connect with participants and get the most out of the virtual event experience.
+
+- [Teams Apps for Meetings](https://www.microsoft.com/en-us/microsoft-teams/meetings-apps "Teams Apps for Meetings") (List of Apps)
+- [Using Microsoft Teams apps for meetings](https://youtu.be/nKAy5rNDus4 "Using Microsoft Teams apps for meetings") (YouTube Overview)
+- [Poll Attendees during a Meeting](https://support.microsoft.com/en-us/office/poll-attendees-during-a-teams-meeting-9923b7d4-ea97-4aa2-b8b8-b45fefe7d454 "Poll Attendees during a Meeting") (Good 'getting started' app that's simple and included)
