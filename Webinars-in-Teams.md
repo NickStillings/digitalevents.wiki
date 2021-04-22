@@ -24,7 +24,7 @@
 Webinars are Teams Meetings with new capabilities to help manage public webinars and seminars. When scheduling a Teams Meeting you can now enable it for webinar capabilities with the following:
 
 **1. Registration and Attendee Reporting**
-You can add a custom attendee registration page to your meeting to manage attendance. You'll send the registration link to attendees instead of inviting them to the Taams Meeting.  Following registration, attendees automatically receive an email confirmation with an iCalendar file, and a Join Meeting link to join the webinar.
+You can add a custom attendee registration page to your meeting to manage attendance. You'll send the registration link to attendees instead of inviting them to the Teams Meeting.  Following registration, attendees automatically receive an email confirmation with an iCalendar file, and a Join Meeting link to join the webinar.
 
 ![Animation of Webinar Features](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.webinar.1.registration.gif)
 
