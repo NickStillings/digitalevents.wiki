@@ -91,10 +91,9 @@ You can deliver highly produced events using additional tools. Example scenarios
 - [Microsoft Support - Broadcasting audio and video from Teams with NDI technology](https://support.microsoft.com/en-us/office/broadcasting-audio-and-video-from-teams-with-ndi-technology-e91a0adb-96b9-4dca-a2cd-07181276afa3 "Broadcasting audio and video from Teams with NDI technology")
 
 **OBS Studio®️**
-- Open Broadcaster Software®️
-https://obsproject.com
+- [Open Broadcaster Software®️](https://obsproject.com)
 - [Live Events with OBS](https://resources.techcommunity.microsoft.com/live-event-with-obs/ "Live Events with OBS")
-- [Live Events with other encoders]https://docs.microsoft.com/en-us/stream/live-encoder-setup/ "Live Events with Other Encoders")
+- [Live Events with other encoders](https://docs.microsoft.com/en-us/stream/live-encoder-setup/ "Live Events with Other Encoders")
 - [Collab 365: Using OBS Studio with Microsoft Teams](https://collab365.com/using-obs-studio-with-microsoft-teams/ "Collab 365: Using OBS Studio with Microsoft Teams")
 
 **John Moore YouTube Channel**
