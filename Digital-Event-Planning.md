@@ -1,3 +1,9 @@
+[Digital Event Planning](https://github.com/NickStillings/digitalevents/wiki/Digital-Event-Planning) | [Digital Event Venue](https://github.com/NickStillings/digitalevents/wiki/Digital-Event-Venue) | [Speaker Readiness](https://github.com/NickStillings/digitalevents/wiki/Speaker-Readiness) | [Webinars in Teams](https://github.com/NickStillings/digitalevents/wiki/Webinars-in-Teams) | [M365 Live Events](https://github.com/NickStillings/digitalevents/wiki/M365-Live-Events) | [Digital Event Toolkit](https://github.com/NickStillings/digitalevents/tree/main/Digital%20Toolkit)
+---|---|---|---|---|---
+
+
+***
+
 ## Microsoft Lists: Single Source of Truth for Event Planners
 Coordinating content, speakers, and the schedule for a digital event requires working form a single source of truth as an event planner. Tracking event details, ensuring planning and preparation is complete, and managing details is critical to success. Agenda items and breakout sessions generate “session metadata” like descriptions, speaker bios, meeting links, and other information that you need to track.  
 
