@@ -107,6 +107,7 @@ You can deliver highly produced events using additional tools. Example scenarios
 ### Live Events End User Training
 
 **Teams Live Events Step-by-Step**
+
 [Getting Started with Teams Live Events](https://support.office.com/en-us/article/get-started-with-microsoft-teams-live-events-d077fec2-a058-483e-9ab5-1494afda578a) - All Roles
 1. [Schedule a live event](https://support.microsoft.com/en-us/office/schedule-a-teams-live-event-7a9ce97c-e1cd-470f-acaf-e6dfc179a0e2) - Organizer
 2. [Invite attendees](https://support.microsoft.com/en-us/office/invite-attendees-to-a-teams-live-event-99c34ccc-296d-40c5-b06c-b0afbc6674f8) - Organizer
@@ -116,6 +117,7 @@ You can deliver highly produced events using additional tools. Example scenarios
 6. [Manage the recording and reports](https://support.office.com/en-us/article/manage-a-live-event-recording-and-reports-in-teams-6d1f5da9-74b7-4771-977d-b89eba194578) - Producer, Organizer
 
 **Yammer Live Events - Produced with Teams**
+
 [Organize a Live Event in Yammer](https://support.office.com/en-us/article/organize-a-live-event-in-yammer-105dd7af-9caf-4a5e-8a44-56d203e96551#encoder)
 1. [Schedule the live event](https://support.office.com/en-us/article/broadcast-a-live-event-in-yammer-using-teams-333a5ea6-c73e-4717-8c53-7ea8f8de2724#step1)- Organizer
 2. [Share the live event link](https://support.office.com/en-us/article/broadcast-a-live-event-in-yammer-using-teams-333a5ea6-c73e-4717-8c53-7ea8f8de2724#step2)- Organizer
@@ -130,6 +132,7 @@ You can deliver highly produced events using additional tools. Example scenarios
 4. [Follow up afterwards](https://support.office.com/en-us/article/schedule-and-produce-a-live-event-in-yammer-using-an-external-app-or-device-a132ee36-01e8-4262-92b3-f532eb7fa02e#step4)
 
 **Microsoft Stream Live Events**
+
 [Overview of live events in Microsoft Stream](https://docs.microsoft.com/en-us/stream/live-event-overview#overview-of-live-events)
 1. [How to Create a Live Event in Microsoft Stream](https://docs.microsoft.com/en-us/stream/live-create-event)
 2. [Schedule the Live Event in Stream](https://docs.microsoft.com/en-us/stream/live-create-event#schedule-the-live-event)
