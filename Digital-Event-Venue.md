@@ -1,3 +1,6 @@
+Digital Event Planning | Digital Event Venue | Speaker Preparation | Webinars in Teams | M365 Live Events | Digital Toolkit
+---|---|---|---|---|---
+
 ## SharePoint Spaces
 SharePoint spaces is a web-based, immersive platform, which lets you create and share, secure and extensible mixed reality experiences. Add a new dimension to your intranet by using 2- and 3D web parts to create your mixed reality vision.
 
