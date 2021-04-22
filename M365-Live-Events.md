@@ -73,19 +73,19 @@ Start at the [Virtual Event Guidance](https://adoption.microsoft.com/virtual-eve
 - **Live Event Virtual Event Guidance** - https://adoption.microsoft.com/virtual-event-guidance/
 - **Live Event Technical Community** - https://techcommunity.microsoft.com/t5/virtual-events-and-webinars/bd-p/TeamsVirtualEvents
 - **Live Event Assistance Program** - https://resources.techcommunity.microsoft.com/live-events/assistance
-- **Live Event Reporting** - https://aka.ms/TeamsLiveEventsReport\
-= **Live Event eCDN Partners ** - https://docs.microsoft.com/en-us/stream/ecdn
+- **Live Event Reporting** - https://aka.ms/TeamsLiveEventsReport
+- **Live Event eCDN Partners ** - https://docs.microsoft.com/en-us/stream/ecdn
 
 
 ***
+
 ### Advanced Production
 You can deliver highly produced events using additional tools. Example scenarios can include executive panels, internal or public conferences and events that include pre-recorded content, or multiple remote presenters with a single host as you might see on the nightly news. 
 
 ![Advanced production workflow](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.broadcast.4.advancedprod.jpg)
 
 **NewTek NDI™**
-- NewTek NDI Applications
-https://www.newtek.com/ndi/applications
+- [NewTek NDI Applications](https://www.newtek.com/ndi/applications)
 - [Microsoft Technical Documentation - Use NDI in Teams](https://docs.microsoft.com/en-US/microsoftteams/use-ndi-in-meetings "- Microsoft Documentation - Use NDI in Teams")
 - [NewTek Technical Documentation: Enabling NDI in Teams](https://support.newtek.com/hc/en-us/articles/360055420373-Microsoft-Teams-how-to-enable-NDI "NewTek Documentation: Enabling NDI in Teams")
 - [Microsoft Support - Broadcasting audio and video from Teams with NDI technology](https://support.microsoft.com/en-us/office/broadcasting-audio-and-video-from-teams-with-ndi-technology-e91a0adb-96b9-4dca-a2cd-07181276afa3 "Broadcasting audio and video from Teams with NDI technology")
