@@ -28,8 +28,7 @@ Microsoft Lists are a great resource to keep everything in one spot – you can 
 - [How to Use Microsoft Lists (Kevin Stratvert)](https://youtu.be/xKQKw_hCqko "How to Use Microsoft Lists (Kevin Stratvert)")
 
 **Technical Documentation**
-- Manage the Lists app for Your Organization
-https://docs.microsoft.com/en-us/MicrosoftTeams/manage-lists-app
+- [Manage the Lists App for your Organization](https://docs.microsoft.com/en-us/MicrosoftTeams/manage-lists-app)
 
 ***
 
