@@ -1,5 +1,9 @@
 ## Teams Apps for Meetings
-Microsoft Teams Apps for Meetings are applications from Microsoft and third parties that integrate directly into Teams meetings and webinars.  You can use apps to make your meetings more visually engaging and effective. Virtual events are more than meetings, they’re experiences that start before and continue after.  Microsoft Teams apps for meetings help you connect with participants and get the most out of the virtual event experience.
+Microsoft Teams Apps for Meetings are applications from Microsoft and third parties that integrate directly into Teams meetings and webinars.  You can use apps to make your meetings more visually engaging and effective. Virtual events are more than meetings, they’re experiences that start before and continue after.  
+
+![screenshot of Teams apps for meetings](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.venue.2.apps.jpg)
+
+Microsoft Teams apps for meetings help you connect with participants and get the most out of the virtual event experience.
 
 - [Teams Apps for Meetings](https://www.microsoft.com/en-us/microsoft-teams/meetings-apps "Teams Apps for Meetings") (List of Apps)
 - [Using Microsoft Teams apps for meetings](https://youtu.be/nKAy5rNDus4 "Using Microsoft Teams apps for meetings") (YouTube Overview)
