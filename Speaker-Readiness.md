@@ -6,6 +6,8 @@
 
 From technical setup to practice sessions to delivery prep, there's a lot to learn about the basics of speaker readiness for virtual events. Whether you are an experienced speaker or brand new to the discipline, this introductory series will help you understand what you need to do to set yourself up for success at digital events.
 
+![Picture of event speakers](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.speaker.5.overview.jpg)
+
 ## General Resources for Digital Event Presenters
 
 - [Microsoft Teams Help and Learning](https://support.microsoft.com/en-us/teams) (see section on Meetings)
