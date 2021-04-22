@@ -20,7 +20,7 @@ SharePoint spaces is a web-based, immersive platform, which lets you create and 
 https://www.exploresharepointspaces.com/
 - Overview Video
 https://youtu.be/KD5ZgYdA8f4
-- Technical Forum (very little details) https://resources.techcommunity.microsoft.com/sharepoint-spaces/c
+- Technical Forum (very little details) https://resources.techcommunity.microsoft.com/sharepoint-spaces/
 
 
 **End User Training**
