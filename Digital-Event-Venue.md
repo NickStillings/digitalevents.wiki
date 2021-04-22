@@ -1,4 +1,4 @@
-Digital Event Planning | Digital Event Venue | Speaker Preparation | Webinars in Teams | M365 Live Events | Digital Toolkit
+Digital Event Planning | Digital Event Venue | Speaker Preparation | Webinars in Teams | M365 Live Events | Digital Event Toolkit
 ---|---|---|---|---|---
 
 ## SharePoint Spaces
