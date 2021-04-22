@@ -1,4 +1,4 @@
-Digital Event Planning | Digital Event Venue | Speaker Preparation | Webinars in Teams | M365 Live Events | Digital Event Toolkit
+[Digital Event Planning](https://github.com/NickStillings/digitalevents/wiki/Digital-Event-Planning) | [Digital Event Venue](https://github.com/NickStillings/digitalevents/wiki/Digital-Event-Venue) | [Speaker Readiness](https://github.com/NickStillings/digitalevents/wiki/Speaker-Readiness) | Webinars in Teams | M365 Live Events | Digital Event Toolkit
 ---|---|---|---|---|---
 
 ## SharePoint Spaces
