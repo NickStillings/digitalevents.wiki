@@ -59,6 +59,7 @@ The Microsoft 365 Champion Management Platform is a toolkit designed to help you
 
 * **Champions Platform Overview** - https://adoption.microsoft.com/champion-management-platform/
 * **Champions Platform Deployment** - https://github.com/OfficeDev/microsoft-teams-apps-champion-management
+* **Overview Video w/M365 Consultant Nicholas Cottrell** - https://youtu.be/c5f_hLchIq8
 * **Deployment Overview Video w/Stuart Rideout** - https://youtu.be/ils7vA1PUz4
 * **Customization Overview Video w/Stuart Rideout** - https://youtu.be/ils7vA1PUz4
 
