@@ -8,7 +8,7 @@ From technical setup to practice sessions to delivery prep, there's a lot to lea
 
 ![Picture of event speakers](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.speaker.5.overview.jpg)
 
-## General Resources for Digital Event Presenters
+## General Help Resources for Digital Event Speakers and Presenters
 
 - [Microsoft Teams Help and Learning](https://support.microsoft.com/en-us/teams) (see section on Meetings)
 - [PowerPoint Help and Learning](https://support.microsoft.com/en-us/powerpoint) (review the section under Present)
