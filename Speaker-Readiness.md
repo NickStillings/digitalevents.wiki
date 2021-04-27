@@ -75,14 +75,14 @@ Champions can help reduce the strain on resources of the core IT services team. 
 
 ![Screenshot of a Champions Community](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.speaker.4.champion.jpg)
 
-**Create Champions Community Space**. You need a spot for meetings, questions, and shared best practices. A Team or Channel in Microsoft Teams or a Community in Microsoft Yammer are ideal spaces. A modern SharePoint Online site can be visually compelling but should be accompanied by Teams or Yammer to allow dialog and conversation.
+**1. Create Champions Community Space**. You need a spot for meetings, questions, and shared best practices. A Team or Channel in Microsoft Teams or a Community in Microsoft Yammer are ideal spaces. A modern SharePoint Online site can be visually compelling but should be accompanied by Teams or Yammer to allow dialog and conversation.
 
-**Recruit a Champions Community Sponsor**. A community Sponsor might be a leader or executive in a stakeholder group in your organization. They could be someone accountable for internal communications or external evangelism. A sponsor in your organization&#39;s leadership can help evangelize the community, assist with any escalations, and advocate on your behalf.
+**2. Recruit a Champions Community Sponsor**. A community Sponsor might be a leader or executive in a stakeholder group in your organization. They could be someone accountable for internal communications or external evangelism. A sponsor in your organization&#39;s leadership can help evangelize the community, assist with any escalations, and advocate on your behalf.
 
-**Identify Your Champions**. Champions will often self-select and join a community once they&#39;re aware of the opportunity. Check with project owners from past in-person and digital events to identify the best speakers and evangelists in your organization and invite them to join the community.
+**3. Identify Your Champions**. Champions will often self-select and join a community once they&#39;re aware of the opportunity. Check with project owners from past in-person and digital events to identify the best speakers and evangelists in your organization and invite them to join the community.
 
-**Reward the Champions**. Many Champions participate for the opportunity to help others and for organizational recognition. Praise from leadership, special badges or titles, and the opportunities not available to the rest of the organization can be great incentives. Be sure to ask the champions themselves what they&#39;d like to get from participating.
+**4. Reward the Champions**. Many Champions participate for the opportunity to help others and for organizational recognition. Praise from leadership, special badges or titles, and the opportunities not available to the rest of the organization can be great incentives. Be sure to ask the champions themselves what they&#39;d like to get from participating.
 
-**Champion &quot;Office Hours&quot;.** Informal office hours are a fantastic way to compliment formal training. Solicit topics from your community and ask if members would like to host sessions or deliver tips and best practices. Include an IT professional to assist with any issues related to policy or configuration.
+**5. Champion &quot;Office Hours&quot;.** Informal office hours are a fantastic way to compliment formal training. Solicit topics from your community and ask if members would like to host sessions or deliver tips and best practices. Include an IT professional to assist with any issues related to policy or configuration.
 
-**Library of Best Practices.** Record your Office Hours sessions and publish decks and hands to your community to build a library of Digital Speaker Best Practices. It&#39;s better to build the library over time and let the champions contribute than trying to create it all yourself!
+**6. Library of Best Practices.** Record your Office Hours sessions and publish decks and hands to your community to build a library of Digital Speaker Best Practices. It&#39;s better to build the library over time and let the champions contribute than trying to create it all yourself!
