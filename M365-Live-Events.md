@@ -84,6 +84,11 @@ You can deliver highly produced events using additional tools. Example scenarios
 
 ![Advanced production workflow](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.broadcast.4.advancedprod.jpg)
 
+**Favorite Creators share their Tips**
+- [Scott Hanselman: Take Webcam Video Calls to the Next Level with OBS, NDI Tools, and Elgato Stream Deck](https://www.hanselman.com/blog/good-better-best-creating-the-ultimate-remote-worker-webcam-setup-on-a-budget) (Scott's [blog](https://www.hanselman.com/blog/category) is a an incredible collection of tips and insights)
+- [John Moore: Build your live stream with Microsoft Teams NDI and OBS Studio](https://youtu.be/ngLfEVU46x0 "Build your live stream with Microsoft Teams NDI and OBS Studio")
+(John's [YouTube channel](https://www.youtube.com/channel/UCM-toiSESCQwFqIJug0b3gA) is a fantastic collection of tips on Teams, Live Events, Meetings, and More)
+
 **NewTek NDI™**
 - [NewTek NDI Applications](https://www.newtek.com/ndi/applications)
 - [Microsoft Technical Documentation - Use NDI in Teams](https://docs.microsoft.com/en-US/microsoftteams/use-ndi-in-meetings "- Microsoft Documentation - Use NDI in Teams")
@@ -96,10 +101,7 @@ You can deliver highly produced events using additional tools. Example scenarios
 - [Live Events with other encoders](https://docs.microsoft.com/en-us/stream/live-encoder-setup/ "Live Events with Other Encoders")
 - [Collab 365: Using OBS Studio with Microsoft Teams](https://collab365.com/using-obs-studio-with-microsoft-teams/ "Collab 365: Using OBS Studio with Microsoft Teams")
 
-**Favorite Creators **
-- [Scott Hanselman: Take Webcam Video Calls to the Next Level with OBS, NDI Tools, and Elgato Stream Deck](https://www.hanselman.com/blog/good-better-best-creating-the-ultimate-remote-worker-webcam-setup-on-a-budget) (Scott's [blog](https://www.hanselman.com/blog/category) is a an incredible collection of tips and insights)
-- [John Moore: Build your live stream with Microsoft Teams NDI and OBS Studio](https://youtu.be/ngLfEVU46x0 "Build your live stream with Microsoft Teams NDI and OBS Studio")
-(John's [YouTube channel](https://www.youtube.com/channel/UCM-toiSESCQwFqIJug0b3gA) is a fantastic collection of tips on Teams, Live Events, Meetings, and More)
+
 
 ***
 
