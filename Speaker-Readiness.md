@@ -15,7 +15,7 @@ From technical setup to practice sessions to delivery prep, there's a lot to lea
 - [PowerPoint Tips for Effective Presentations](https://support.microsoft.com/en-us/office/tips-for-creating-and-delivering-an-effective-presentation-f43156b0-20d2-4c51-8345-0c337cefb88b?ui=en-us&amp;rs=en-us&amp;ad=us#bm2) (basic best practices)
 - [LinkedIn Learning: Executive Presence on Video Conference Calls](https://www.linkedin.com/learning/executive-presence-on-video-conference-calls/)
 - [LinkedIn Learning: Creating a Basic Lighting Setup](https://www.linkedin.com/learning/web-video-lighting/creating-a-basic-lighting-setup-in-a-home-or-office)
-
+- [Scott Hanselman: Creating the Ultimate Remote Worker Webcam Setup on a Budget](https://www.hanselman.com/blog/good-better-best-creating-the-ultimate-remote-worker-webcam-setup-on-a-budget)
 
 ***
 
