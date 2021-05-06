@@ -1,3 +1,10 @@
+[Digital Events Overview](https://github.com/NickStillings/digitalevents/) | [Digital Event Planning](https://github.com/NickStillings/digitalevents/wiki/Digital-Event-Planning) | [Digital Event Venue](https://github.com/NickStillings/digitalevents/wiki/Digital-Event-Venue) | [Speaker Readiness](https://github.com/NickStillings/digitalevents/wiki/Speaker-Readiness) | [Webinars in Teams](https://github.com/NickStillings/digitalevents/wiki/Webinars-in-Teams) | [Town Halls](https://github.com/NickStillings/digitalevents/wiki/Town-Halls) | [M365 Live Events](https://github.com/NickStillings/digitalevents/wiki/M365-Live-Events) | [Digital Event Toolkit](https://github.com/NickStillings/digitalevents/tree/main/Digital%20Toolkit)
+---|---|---|---|---|---|---|---
+
+
+
+***
+
 Employee engagement is a major contributor to workplace satisfaction, loyalty, and productivity in any organization.  From executive broadcasts to radio programs to recurring product training, digital event events in Microsoft 365 keep communities engaged across boundaries in real-time and as conversations evolve. The result is an informed and more connected workforce that feels deeply engaged with their corporate environment and included in company initiatives.
 
 ### [Microsoft IT Showcase: Town Halls; Exec Q & A; All-hands Events](https://www.microsoft.com/en-us/itshowcase/improving-employee-engagement-with-live-events-in-microsoft-365)
