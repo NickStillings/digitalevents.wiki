@@ -14,6 +14,10 @@ Employee engagement is a major contributor to workplace satisfaction, loyalty, a
 * **[Yammer Live Event Playbook for Town Halls](https://github.com/NickStillings/digitalevents/blob/main/Digital%20Toolkit/Yammer%20Live%20Event%20Playbook.pdf)**
 * **[Yammer Live Event Resources and Templates](https://github.com/NickStillings/digitalevents/blob/main/Digital%20Toolkit/Yammer%20Live%20Event%20Resource%20and%20Templates.pptx)**
 
+
+***
+
+
 ### Microsoft IT Showcase: Town Halls; Exec Q & A; All-hands Events
 **Read: [Microsoft IT Showcase](https://www.microsoft.com/en-us/itshowcase/improving-employee-engagement-with-live-events-in-microsoft-365)**
 
@@ -36,6 +40,11 @@ Microsoft uses integrated live event capabilities in Microsoft 365 to create, ru
 * **Event Recording and Post-Event Access** - The ability to extend the shelf life of the content and messaging by segmenting event recordings quickly and sharing them across all the channels that employees use to do their work.
 
 ![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.townhall.3.tasks.jpg)
+
+
+***
+
+
 
 ### Microsoft 365 Blog: Microsoft’s senior leaders bring employees together during COVID-19
 
