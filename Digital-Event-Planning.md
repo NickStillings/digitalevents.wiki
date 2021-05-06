@@ -2,6 +2,7 @@
 ---|---|---|---|---|---|---|---
 
 
+
 ***
 
 ## Microsoft Lists: Single Source of Truth for Event Planners
