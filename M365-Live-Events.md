@@ -49,12 +49,12 @@ Live Event in Microsoft Teams | Live Event in Yammer | Live Event in Stream
 
 **Live Event Capacity until June 30, 2021**
 
-To continue help support our customers, through June 30, 2021, we extended limit increases for live events, including:
+To continue help support our customers, through Dec 31, 2021, we extended limit increases for live events, including:
 - 20,000 attendees
 - 50 concurrent events can be hosted simultaneously across a tenant
 - 16 hour event duration per broadcast
 
-**Live Event Capacity (after July 1 2021)**
+**Live Event Capacity (after Dec 31 2021)**
 
 - 10,000 attendees
 - 20 concurrent events can be hosted simultaneously across a tenant
