@@ -47,7 +47,7 @@ Live Event in Microsoft Teams | Live Event in Yammer | Live Event in Stream
 
 ### Live Event Capacity
 
-**Live Event Capacity until June 30, 2021**
+**Live Event Capacity until December 31, 2021**
 
 To continue help support our customers, through Dec 31, 2021, we extended limit increases for live events, including:
 - 20,000 attendees
