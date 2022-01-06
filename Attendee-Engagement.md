@@ -39,6 +39,7 @@ If you expect everyone to turn on video for a face-to-face conversation, state t
 To avoid random noise and visual distractions, you can disable attendee mics and cameras. Then, when you want someone to speak or be seen, you can let them turn their mic or camera back on.
 
 **Best Practice: Welcome Slide**
+
 It can be difficult to remember all these best practices and convey them live during the digital event. Consider creating a standard "Welcome" or "Housekeeping" slide or checklist that is used for every session and breakout. Include best practices and notes in the speaker notes, and encourage moderators to always start each session with an overview of how attendees can engage and participate.
 
 ![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.16.welcome.jpg)
