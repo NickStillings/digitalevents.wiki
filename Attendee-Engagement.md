@@ -24,7 +24,7 @@ Resources
 
 
 ***
-### Establish Norms for Participation
+### Moderator: Establish Norms for Participation
 At the start of the meeting, establish norms and expectations for participation and collaboration. Should attendees raise their hand, unmute and speak up, or use chat when they have questions and comments? Or, if the agenda is tight, would you prefer they save questions for the end of the meeting?
 
 ![Meeting Norms](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.4.norms.jpg)
@@ -39,7 +39,7 @@ To avoid random noise and visual distractions, you can disable attendee mics and
 
 ------------
 
-### Ensure Everyone is Included.
+### All: Ensure Everyone is Included.
 Make sure all attendees have opportunities to share information and ideas and ask questions. Remote attendees should have equal opportunity to contribute as those together in a conference room. Also, consider that there could be unique accessibility needs or cultural differences among your attendees.
 
 ![Reactions](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.6.reactions.jpg)
@@ -105,9 +105,27 @@ The Translate feature for PowerPoint Live allows attendees to convert any text i
 - [Share PowerPoint Slides in a Teams Meeting](https://support.microsoft.com/en-us/office/share-powerpoint-slides-in-a-teams-meeting-fc5a5394-2159-419c-bc59-1f64c1f4e470 "Share PowerPoint Slides in a Teams Meeting")
 - [Use a Screen Reader with PowerPoint Live](https://support.microsoft.com/en-us/office/use-a-screen-reader-to-attend-a-powerpoint-live-session-in-microsoft-teams-d2bdc7aa-4288-4159-a1ca-02f63e4a9a27#:~:text=Change%20to%20high%20contrast%20view%20In%20the%20Microsoft,%22View%20slides%20in%20high%20contrast%2C%22%20and%20press%20Enter. "Use a Screen Reader with PowerPoint Live")
 
+
 ------------
 
-### Poll Attendees During a Teams Meeting
+### Organizer: Q&A in a Teams Meeting
+
+The Q&A App for Teams meetings and webinars (currently in public preview) provides a moderated Q&A experience in Teams Meetings.  You can use Q&A in place of (or in addition to) the Teams meeting chat. By including Q&A in any Teams Meeting or Webinar, event organizers add the ability for attendees to have a focused, structured conversation where they can ask questions and engage in the discussion with the rich social Q&A features.
+
+[https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.15.qa.jpg](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.15.qa.jpg)
+
+There are two types of core experiences: Unmoderated and Moderated Q&A. Unmoderated Q&A enables all attendee questions to be immediately posted into the Q&A feed for your Meeting or Webinar. Moderated Q&A requires questions to be reviewed by the Organizer, before being published for attendees to view and comment on.
+
+[Overview of the Q&A App (YouTube, 2m 11s)](https://www.youtube.com/watch?v=2ro1RVz5le4 "Overview of the Q&A App (YouTube, 2m 11s)")
+[Add Q&A to a Teams Meeting or Webinar](https://support.microsoft.com/en-us/office/add-q-a-to-a-teams-meeting-or-webinar-66b297ac-b54e-47f4-a16f-74cfc98e594c "Add Q&A to a Teams Meeting or Webinar")
+
+
+
+
+
+------------
+
+### Moderator: Poll Attendees During a Teams Meeting
 As a meeting organizer or presenter, you can use Microsoft Forms to create polls before your Microsoft Teams meeting, then launch them during it so attendees from any endpoint (mobile, web, desktop) can view and answer. You can even poll attendees before your meeting and collect information ahead of it.
 
 ![Polls](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.1.polls.jpg)
