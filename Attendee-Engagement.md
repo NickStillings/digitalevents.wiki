@@ -39,6 +39,7 @@ If you expect everyone to turn on video for a face-to-face conversation, state t
 To avoid random noise and visual distractions, you can disable attendee mics and cameras. Then, when you want someone to speak or be seen, you can let them turn their mic or camera back on.
 
 **Best Practice: Welcome Slide**
+
 It can be difficult to remember all these best practices and convey them live during the digital event. Consider creating a standard "Welcome" or "Housekeeping" slide or checklist that is used for every session and breakout. Include best practices and notes in the speaker notes, and encourage moderators to always start each session with an overview of how attendees can engage and participate.
 
 ![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.16.welcome.jpg)
@@ -63,8 +64,7 @@ Make sure all attendees have opportunities to share information and ideas and as
 **Attendee Reactions in Teams Meetings and Webinars**
 Encourage attendees to express themselves to help make Teams meetings more inclusive, engaging, and fun!  Attendees can hover over **Show reaction** in meeting controls at the upper-right area of the screen. They can select the reaction they want to express.  The reaction icon will appear for a few seconds in their live video feed or on their profile picture. 
 
-![](![Reactions](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.6.reactions.jpg))
-
+![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.6.reactions.jpg)
 
 **Raise Hand for Question or Comment**
 During a meeting, attendees can raise their hand virtually to let presenters and moderators know they want to contribute without interrupting the conversation.
