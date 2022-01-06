@@ -30,6 +30,7 @@ Make sure all attendees have opportunities to share information and ideas and as
 - [Raise Hand in Teams Meetings](https://support.microsoft.com/en-us/office/raise-your-hand-in-a-teams-meeting-bb2dd8e1-e6bd-43a6-85cf-30822667b372 "Raise Hand in Teams Meetings")
 
 
+
 ------------
 
 ### Enable Closed Captions in Teams
@@ -69,7 +70,9 @@ PowerPoint Live in Microsoft Teams is a new remote presenting and meeting experi
 - [Introducing PowerPoint Live in Teams Meetings](https://techcommunity.microsoft.com/t5/microsoft-365-blog/introducing-powerpoint-live-in-microsoft-teams/ba-p/2140980 "Introducint PowerPoint Live in Teams Meetings")
 - [Share PowerPoint Slides in a Teams Meeting](https://support.microsoft.com/en-us/office/share-powerpoint-slides-in-a-teams-meeting-fc5a5394-2159-419c-bc59-1f64c1f4e470 "Share PowerPoint Slides in a Teams Meeting")
 
-Attendees with visual impairments can benefit from assistive technologies in PowerPoint Live - PowerPoint Live is compatible with common screen readers, and includes a high contrast mode to make slides easier to see.
+Attendees with visual impairments can benefit from assistive technologies in PowerPoint Live - PowerPoint Live is compatible with common screen readers, and includes a high contrast mode to make slides easier to see.   
+
+The Translate feature for PowerPoint Live allows attendees to convert any text in the slide to their own language while in private view. The translation option is only available if presenters use the PowerPoint Live option in a Microsoft Teams meeting. The feature is currently supported in nineteen languages, including Arabic, Chinese, English, French, German, and Hindi.
 
 ![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.12.pptlive.jpg)
 
