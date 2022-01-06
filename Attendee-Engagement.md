@@ -40,6 +40,8 @@ In a Teams Meeting, Teams can detect what’s said in a meeting and present real
 
 ![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.11.captions2.jpg)
 
+**Enabling Live Captions in Teams meetings and Live Events**
+
 - [Use Live Captions in a Teams Meeting](https://support.microsoft.com/en-us/office/use-live-captions-in-a-teams-meeting-4be2d304-f675-4b57-8347-cbd000a21260 "Use Live Captions in a Teams Meeting")
 - [Use Live Captions in a Microsoft 365 Live Event Broadcast](https://support.microsoft.com/en-us/office/use-live-captions-in-a-live-event-1d6778d4-6c65-4189-ab13-e2d77beb9e2a "Use Live Captions in a Microsoft 365 Live Event Broadcast")
 
@@ -56,6 +58,7 @@ If your presentation includes embedded media (video or audio) you can also add a
 
 ![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.12.subtitles.jpg)
 
+**Using Subtitles and Closed Captions in the PowerPoint Desktop App**
 - [Present with real-time, automatic captions or subtitles in PowerPoint](https://support.microsoft.com/en-us/office/present-with-real-time-automatic-captions-or-subtitles-in-powerpoint-68d20e49-aec3-456a-939d-34a79e8ddd5f#:~:text=PowerPoint%20Set%20Subtitles%201%20On%20the%20Slide%20Show,bottom%20margin%20of%20the%20slide%20...%20See%20More. "Present with real-time, automatic captions or subtitles in PowerPoint")
 - [Add Closed Captions to Media (embedded Video/Audio) in PowerPoint](https://support.microsoft.com/en-us/office/add-closed-captions-or-subtitles-to-media-in-powerpoint-df091537-fb22-4507-898f-2358ddc0df18 "Add Closed Captions to Media (embedded Video/Audio) in PowerPoint")
 
@@ -67,8 +70,7 @@ PowerPoint Live in Microsoft Teams is a new remote presenting and meeting experi
 **NOTE**: PowerPoint Live in Teams does **NOT** work in Teams Live Events, and Teams Meeting Recordings do **NOT** include PowerPoint Live annotations and animations.
 
 ![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.12.pptlivegrid.jpg)
-- [Introducing PowerPoint Live in Teams Meetings](https://techcommunity.microsoft.com/t5/microsoft-365-blog/introducing-powerpoint-live-in-microsoft-teams/ba-p/2140980 "Introducint PowerPoint Live in Teams Meetings")
-- [Share PowerPoint Slides in a Teams Meeting](https://support.microsoft.com/en-us/office/share-powerpoint-slides-in-a-teams-meeting-fc5a5394-2159-419c-bc59-1f64c1f4e470 "Share PowerPoint Slides in a Teams Meeting")
+
 
 Attendees with visual impairments can benefit from assistive technologies in PowerPoint Live - PowerPoint Live is compatible with common screen readers, and includes a high contrast mode to make slides easier to see.   
 
@@ -76,6 +78,8 @@ The Translate feature for PowerPoint Live allows attendees to convert any text i
 
 ![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.12.pptlive.jpg)
 
+- [Introducing PowerPoint Live in Teams Meetings](https://techcommunity.microsoft.com/t5/microsoft-365-blog/introducing-powerpoint-live-in-microsoft-teams/ba-p/2140980 "Introducint PowerPoint Live in Teams Meetings")
+- [Share PowerPoint Slides in a Teams Meeting](https://support.microsoft.com/en-us/office/share-powerpoint-slides-in-a-teams-meeting-fc5a5394-2159-419c-bc59-1f64c1f4e470 "Share PowerPoint Slides in a Teams Meeting")
 - [Use a Screen Reader with PowerPoint Live](https://support.microsoft.com/en-us/office/use-a-screen-reader-to-attend-a-powerpoint-live-session-in-microsoft-teams-d2bdc7aa-4288-4159-a1ca-02f63e4a9a27#:~:text=Change%20to%20high%20contrast%20view%20In%20the%20Microsoft,%22View%20slides%20in%20high%20contrast%2C%22%20and%20press%20Enter. "Use a Screen Reader with PowerPoint Live")
 
 ------------
