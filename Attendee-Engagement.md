@@ -60,7 +60,7 @@ Consider holding an "Event Debrief" to allow speakers and moderators to share wh
 ### All: Ensure Everyone is Included.
 Make sure all attendees have opportunities to share information and ideas and ask questions. Remote attendees should have equal opportunity to contribute as those together in a conference room. Also, consider that there could be unique accessibility needs or cultural differences among your attendees.
 
-![Reactions](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.6.reactions.jpg)
+![Reactions](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.6.reactionsa.jpg)
 
 **Meeting Inclusion Resources**
 - [Turn on Live Captions in PowerPoint](https://support.microsoft.com/en-us/office/present-with-real-time-automatic-captions-or-subtitles-in-powerpoint-68d20e49-aec3-456a-939d-34a79e8ddd5f?ui=en-us&rs=en-us&ad=us "Turn on Live Captions in PowerPoint")
