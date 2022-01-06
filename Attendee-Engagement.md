@@ -25,9 +25,22 @@ Make sure all attendees have opportunities to share information and ideas and as
 
 **Meeting Inclusion Resources**
 - [Turn on Live Captions in PowerPoint](https://support.microsoft.com/en-us/office/present-with-real-time-automatic-captions-or-subtitles-in-powerpoint-68d20e49-aec3-456a-939d-34a79e8ddd5f?ui=en-us&rs=en-us&ad=us "Turn on Live Captions in PowerPoint")
-- [Use Live Captions in a Teams Meeting](https://support.microsoft.com/en-us/office/use-live-captions-in-a-teams-meeting-4be2d304-f675-4b57-8347-cbd000a21260 "Use Live Captions in a Teams Meeting")
+
 - [Express yourself in Teams meetings with Live Reactions](https://support.microsoft.com/en-us/office/express-yourself-in-teams-meetings-with-live-reactions-a8323a40-3d07-4129-934b-305370a36e21 "Express yourself in Teams meetings with Live Reactions")
 - [Raise Hand in Teams Meetings](https://support.microsoft.com/en-us/office/raise-your-hand-in-a-teams-meeting-bb2dd8e1-e6bd-43a6-85cf-30822667b372 "Raise Hand in Teams Meetings")
+
+
+------------
+
+### Enable Closed Captions or Subtitles.
+Closed captioning and subtitles can improve accessibility and inclusion in your digital event in several ways.  Closed captioning has always helped improve the accessibility of event content for those living with disabilities, mainly those viewers with any kind of hearing loss.  It also makes it easier for non-native language speakers to watch. But the experience can benefit everyone - Closed captions are known to improve the average watch time and to ensure that attendees stay engaged with your content.  
+
+In a Teams Meeting, Teams can detect what’s said in a meeting and present real-time captions. In the [new meeting experience](https://support.microsoft.com/en-us/topic/04533e91-3203-4530-a1c0-8f77c0731699 "new meeting experience"), your captions will include speaker attribution.  For Teams Live Events, attendees can view live captions and subtitles in up to six languages in addition to the language being spoken. Event organizers can select the languages from a list of over 50.
+
+![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.11.captions.jpg)
+
+- [Use Live Captions in a Teams Meeting](https://support.microsoft.com/en-us/office/use-live-captions-in-a-teams-meeting-4be2d304-f675-4b57-8347-cbd000a21260 "Use Live Captions in a Teams Meeting")
+- [Use Live Captions in a Microsoft 365 Live Event Broadcast](https://support.microsoft.com/en-us/office/use-live-captions-in-a-live-event-1d6778d4-6c65-4189-ab13-e2d77beb9e2a "Use Live Captions in a Microsoft 365 Live Event Broadcast")
 ------------
 
 ### Poll Attendees During a Teams Meeting
