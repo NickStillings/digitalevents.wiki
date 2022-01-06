@@ -45,7 +45,7 @@ In a Teams Meeting, Teams can detect what’s said in a meeting and present real
 
 ------------
 
-### PowerPoint Screen Sharing - Enabling Subtitles
+### Enable Subtitles when Screen Sharing PowerPoint
 
 Using the Closed Captioning services in Teams Meetings and Teams Live Events provides the best experience for attendees. But what if you are using (gasp!) something other than Microsoft Teams? Or if you're playing a video in your event?  
 
@@ -60,7 +60,7 @@ If your presentation includes embedded media (video or audio) you can also add a
 
 ------------
 
-### PowerPoint Live in Microsoft Teams Meetings
+### Use PowerPoint Live in Teams Meetings
 PowerPoint Live in Microsoft Teams is a new remote presenting and meeting experience. Instead of using your Teams client to send content into the meeting with a screen capture, PowerPoint Live lets you upload your presentation into the Teams Meeting, where it is rendered on the meeting stage in Teams. 
 
 **NOTE**: PowerPoint Live in Teams does **NOT** work in Teams Live Events, and Teams Meeting Recordings do **NOT** include PowerPoint Live annotations and animations.
