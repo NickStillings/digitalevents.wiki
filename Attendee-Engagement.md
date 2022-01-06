@@ -45,13 +45,18 @@ In a Teams Meeting, Teams can detect what’s said in a meeting and present real
 
 ------------
 
-### Enable Subtitles in PowerPoint Screen Sharing
+### PowerPoint Screen Sharing - Enabling Subtitles
 
-What if you are using (gasp!) something other than Microsoft Teams? PowerPoint for Microsoft 365 can transcribe your words as you present and display them on-screen as captions in the same language you are speaking, or as subtitles translated to another language. Use this if you are screen sharing the PowerPoint Show on your monitor.
+Using the Closed Captioning services in Teams Meetings and Teams Live Events provides the best experience for attendees. But what if you are using (gasp!) something other than Microsoft Teams? Or if you're playing a video in your event?  
+
+PowerPoint for Microsoft 365 can transcribe your words as you present and display them on-screen as captions in the same language you are speaking, or as subtitles translated to another language. Use this if you are screen sharing the PowerPoint Show on your monitor.
+
+If your presentation includes embedded media (video or audio) you can also add a closed caption file to your PowerPoint presentation. You can add captions to presentations that you recorded with video narration, screen recordings, and any other video (except online videos) that you insert into PowerPoint.  You can also add captions for embedded audio files using the STAMP add-in.
 
 ![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.12.subtitles.jpg)
 
 - [Present with real-time, automatic captions or subtitles in PowerPoint](https://support.microsoft.com/en-us/office/present-with-real-time-automatic-captions-or-subtitles-in-powerpoint-68d20e49-aec3-456a-939d-34a79e8ddd5f#:~:text=PowerPoint%20Set%20Subtitles%201%20On%20the%20Slide%20Show,bottom%20margin%20of%20the%20slide%20...%20See%20More. "Present with real-time, automatic captions or subtitles in PowerPoint")
+- [Add Closed Captions to Media (embedded Video/Audio) in PowerPoint](https://support.microsoft.com/en-us/office/add-closed-captions-or-subtitles-to-media-in-powerpoint-df091537-fb22-4507-898f-2358ddc0df18 "Add Closed Captions to Media (embedded Video/Audio) in PowerPoint")
 
 ------------
 
