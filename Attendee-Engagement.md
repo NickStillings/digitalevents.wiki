@@ -59,10 +59,11 @@ Consider holding an "Event Debrief" to allow speakers and moderators to share wh
 ### All: Ensure Everyone is Included.
 Make sure all attendees have opportunities to share information and ideas and ask questions. Remote attendees should have equal opportunity to contribute as those together in a conference room. Also, consider that there could be unique accessibility needs or cultural differences among your attendees.
 
-USe Reactions
+
+**Attendee Reactions in Teams Meetings and Webinars**
 Encourage attendees to express themselves to help make Teams meetings more inclusive, engaging, and fun!  Attendees can hover over **Show reaction** in meeting controls at the upper-right area of the screen. They can select the reaction they want to express.  The reaction icon will appear for a few seconds in their live video feed or on their profile picture. 
 
-![Reactions](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.6.reactions.jpg)
+![](![Reactions](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.6.reactions.jpg))
 
 
 **Raise Hand for Question or Comment**
