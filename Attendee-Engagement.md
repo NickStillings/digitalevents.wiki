@@ -2,6 +2,26 @@
 ---|---|---|---|---|---|---|---|---
 
 
+
+***
+### Setting Meeting Options for Engagement
+The default participant settings are for a Teams Meeting and Teams Live Event are determined by your organizations IT administrator. As the meeting organizer, you may want to change them for a specific meeting, event, or breakout session.  The organizer can make these changes on the Meeting options web page or Live Event dialog in Teams.
+
+![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.14.meetingoptionsc.jpg)
+
+**Meeting Options in Teams Meetings**
+You can also access Meeting Options Pane during the Teams Meeting, and make updates to options on the fly to enable or disable specific attendee engagement.  For example, you might disable meeting chat at the start, then enable it when you reach a Q&A portion of the session.
+
+
+**Event Settings in Teams Live Events**
+If you are the organizer of a live event, you schedule it in Teams similar to the way you schedule a regular Teams meeting.  During the process you'll be prompted for Live Event settings. **Moderated Q&A is the only attendee engagement option in Live Events.** Live Events are broadcast events where attendees are viewing a media stream that's streamed to them across the Internet.
+
+Resources
+- [Change Participant Settings for a Teams Meeting](https://support.microsoft.com/en-us/office/change-participant-settings-for-a-teams-meeting-53261366-dbd5-45f9-aae9-a70e6354f88e "Change Participant Settings for a Teams Meeting")
+- [Manage Attendee Audio and Video Settings in a Teams Meeting](https://support.microsoft.com/en-us/office/manage-attendee-audio-and-video-permissions-in-teams-meetings-f9db15e1-f46f-46da-95c6-34f9f39e671a "Manage Attendee Audio and Video Settings in a Teams Meeting")
+- [Schedule a Teams Live Event](https://support.microsoft.com/en-us/office/schedule-a-teams-live-event-7a9ce97c-e1cd-470f-acaf-e6dfc179a0e2 "Schedule a Teams Live Event")
+
+
 ***
 ### Establish Norms for Participation
 At the start of the meeting, establish norms and expectations for participation and collaboration. Should attendees raise their hand, unmute and speak up, or use chat when they have questions and comments? Or, if the agenda is tight, would you prefer they save questions for the end of the meeting?
