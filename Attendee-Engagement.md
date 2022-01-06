@@ -112,7 +112,7 @@ The Translate feature for PowerPoint Live allows attendees to convert any text i
 
 The Q&A App for Teams meetings and webinars (currently in public preview) provides a moderated Q&A experience in Teams Meetings.  You can use Q&A in place of (or in addition to) the Teams meeting chat. By including Q&A in any Teams Meeting or Webinar, event organizers add the ability for attendees to have a focused, structured conversation where they can ask questions and engage in the discussion with the rich social Q&A features.
 
-[https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.15.qa.jpg](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.15.qa.jpg)
+![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.15.qa.jpg](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.15.qa.jpg)
 
 There are two types of core experiences: Unmoderated and Moderated Q&A. Unmoderated Q&A enables all attendee questions to be immediately posted into the Q&A feed for your Meeting or Webinar. Moderated Q&A requires questions to be reviewed by the Organizer, before being published for attendees to view and comment on.
 
