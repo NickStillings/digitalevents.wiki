@@ -13,9 +13,11 @@ Microsoft has over 175,000 employees worldwide and identifying meaningful ways f
 
 ![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.townhall.5.yammer.jpg)
 
+Employee Town Halls are held monthly, currently in an all virtual format. Events last for 45 minutes and are typically about 50% prepared content and 50% Q&A. We ask the entire Senior Leadership Team to attend - which can be a max of 14 people depending on availability. This allows us to showcase a unified leadership team and to address a wider variety of questions. On average we get around 25k employees watching live in-person, with another 10k watching on-demand.
 
+Proactive content is selected by looking at the news agenda for the past month to determine what if any, key moments we want to highlight. In addition, the CEO team will evaluate Satya’s opening remarks to determine what he can cover and then what we want to place in the Q&A. The result is about 7-10 minutes of opening top of mind remarks for Satya and then 1-2 proactive segments from various leaders on key moments or hot topics. 
 
-
+Questions are sourced in the month leading up to the event through a mix of Yammer, Daily Pulse and an anonymous survey. Questions are compiled and the best ones are selected and then pitched to the CEO and SLT comms leads for possible inclusion. We monitor Yammer during the live show as well, and pending time, will sometimes take 1-2 live questions during the show.
 
 
 **Town Hall and All-Hands Digital Toolkit Resources**
@@ -33,8 +35,21 @@ Microsoft has over 175,000 employees worldwide and identifying meaningful ways f
 
 Microsoft uses integrated live event capabilities in Microsoft 365 to create, run, and share events of different types, audiences, and budgets. Using a single robust solution to produce events ranging from global all-hands meetings to specific topical webinars, leaders across the company foster employee engagement, information sharing, and meaningful conversations while achieving their communication goals.  
 
+![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.townhall.5.advancedprod.jpg)
 
-![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.townhall.1.scenarios.jpg)
+We are fortunate to have an in-house media production group, Microsoft Studios, to produce our town hall events. We initially delivered our town halls as out-of-the-box live events, then realized additional production control was needed to bring branding elements, layout control, and an American Sign Language interpreter into the production. Today, town halls are produced as follows:
+1. Senior Leaders join a Microsoft Teams Meeting
+2. Several studio-quality PCs also join the Teams Meeting and extract individual audio/video feeds using NDI Out in Teams.
+3. Our American Sign Language (ASL) interpreter listens to the Teams Meeting, and presents an ASL interpretation in a second Teams meeting. A separate studio PC is also joined to that meeting, extracting her video feed using [Network Device Interface (NDI) Out](https://support.microsoft.com/en-us/office/broadcasting-audio-and-video-from-teams-with-ndi-and-sdi-technology-e91a0adb-96b9-4dca-a2cd-07181276afa3 "Network Device Interface (NDI) Out")
+4. The NDI feeds are sent over a local area network (physical or virtual in Azure) to a media control switch and encoder. The encoder also has stills of each speaker in case their video freezes for any reason
+5. A producer arranges the video layout in the encode and sends it as an RTMP (Real-time emdia protocol) media stream into the Yammer Live Event.
+
+**Implications of This Advanced Production Approach**
+- Senior Leaders join a regular Teams Meeting, an experience they are familiar with
+- Event Producers have more control with the specialized controller to control media layout, transitions, and audio/video
+- It is a more complex setup. Specialized hardware and Teams Meeting Policies must be in place.
+
+
 
 **Components of a Success Town Hall Platform:**
 
