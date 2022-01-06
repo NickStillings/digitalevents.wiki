@@ -101,7 +101,7 @@ The Translate feature for PowerPoint Live allows attendees to convert any text i
 
 
 
-- [Introducing PowerPoint Live in Teams Meetings](https://techcommunity.microsoft.com/t5/microsoft-365-blog/introducing-powerpoint-live-in-microsoft-teams/ba-p/2140980 "Introducint PowerPoint Live in Teams Meetings")
+- [Introducing PowerPoint Live in Teams Meetings](https://techcommunity.microsoft.com/t5/microsoft-365-blog/introducing-powerpoint-live-in-microsoft-teams/ba-p/2140980 "Introducing PowerPoint Live in Teams Meetings")
 - [Share PowerPoint Slides in a Teams Meeting](https://support.microsoft.com/en-us/office/share-powerpoint-slides-in-a-teams-meeting-fc5a5394-2159-419c-bc59-1f64c1f4e470 "Share PowerPoint Slides in a Teams Meeting")
 - [Use a Screen Reader with PowerPoint Live](https://support.microsoft.com/en-us/office/use-a-screen-reader-to-attend-a-powerpoint-live-session-in-microsoft-teams-d2bdc7aa-4288-4159-a1ca-02f63e4a9a27#:~:text=Change%20to%20high%20contrast%20view%20In%20the%20Microsoft,%22View%20slides%20in%20high%20contrast%2C%22%20and%20press%20Enter. "Use a Screen Reader with PowerPoint Live")
 
@@ -112,7 +112,7 @@ The Translate feature for PowerPoint Live allows attendees to convert any text i
 
 The Q&A App for Teams meetings and webinars (currently in public preview) provides a moderated Q&A experience in Teams Meetings.  You can use Q&A in place of (or in addition to) the Teams meeting chat. By including Q&A in any Teams Meeting or Webinar, event organizers add the ability for attendees to have a focused, structured conversation where they can ask questions and engage in the discussion with the rich social Q&A features.
 
-![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.15.qa.jpg](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.15.qa.jpg)
+![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.15.qa.jpg)
 
 There are two types of core experiences: Unmoderated and Moderated Q&A. Unmoderated Q&A enables all attendee questions to be immediately posted into the Q&A feed for your Meeting or Webinar. Moderated Q&A requires questions to be reviewed by the Organizer, before being published for attendees to view and comment on.
 
