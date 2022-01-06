@@ -66,6 +66,7 @@ Encourage attendees to express themselves to help make Teams meetings more inclu
 
 ![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.6.reactions.jpg)
 
+
 **Raise Hand for Question or Comment**
 During a meeting, attendees can raise their hand virtually to let presenters and moderators know they want to contribute without interrupting the conversation.
 
