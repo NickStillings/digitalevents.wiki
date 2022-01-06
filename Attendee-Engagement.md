@@ -24,8 +24,13 @@ Resources
 
 
 ***
-### Moderator: Establish Norms for Participation
-At the start of the meeting, establish norms and expectations for participation and collaboration. Should attendees raise their hand, unmute and speak up, or use chat when they have questions and comments? Or, if the agenda is tight, would you prefer they save questions for the end of the meeting?
+### Moderator: Establish Norms and Encourage Participation
+
+It is the role of the moderator to ensure everyone is included and engaged.  A moderator can help manage questions, take care of housekeeping and logistics, and ensure the presenter remains focused on content.
+
+In a digital event, moderation becomes even more important, as attendees are likely joining from different locations and on different devices. We can ensure a good experience by establishing expectations at the beginning of the session.
+
+At the start of the meeting or event, establish norms and expectations for participation and collaboration. Should attendees raise their hand, unmute and speak up, or use chat when they have questions and comments? Or, if the agenda is tight, would you prefer they save questions for the end of the meeting? Encourage attendees to use reactions in Teams Meetings and Webinars, or the Like button for published questions in Live Events Q&A.
 
 ![Meeting Norms](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.4.norms.jpg)
 
@@ -33,9 +38,21 @@ If you expect everyone to turn on video for a face-to-face conversation, state t
 
 To avoid random noise and visual distractions, you can disable attendee mics and cameras. Then, when you want someone to speak or be seen, you can let them turn their mic or camera back on.
 
+**Best Practice: Welcome Slide**
+It can be difficult to remember all these best practices and convey them live during the digital event. Consider creating a standard "Welcome" or "Housekeeping" slide or checklist that is used for every session and breakout. Include best practices and notes in the speaker notes, and encourage moderators to always start each session with an overview of how attendees can engage and participate.
+
+![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.16.welcome.jpg)
+
+Reinforcement is key! Your moderators may need to deliver the same housekeeping message in several sessions, and gently reinforce during each session, before attendees began to align to the engagement norms you want to encourage.
+
+Consider holding an "Event Debrief" to allow speakers and moderators to share what worked and to idetify areas of improvement.  Then, update your Welcome Slide or other checklists and processes, based on their input.
+
+**Resources**
+
 - [Manage attendee audio and video permissions in Teams meetings](https://support.microsoft.com/en-us/office/manage-attendee-audio-and-video-permissions-in-teams-meetings-f9db15e1-f46f-46da-95c6-34f9f39e671a "Manage Audio and video permissions in Teams Meetings")
 - [Change participant settings for a Teams meeting](https://support.microsoft.com/en-us/office/change-participant-settings-for-a-teams-meeting-53261366-dbd5-45f9-aae9-a70e6354f88e "Change participant settings for a Teams meeting")
 - [Roles in a Teams Meeting](https://support.microsoft.com/en-us/office/roles-in-a-teams-meeting-c16fa7d0-1666-4dde-8686-0a0bfe16e019 "Roles in a Teams Meeting")
+- [Roles in a Teams Live Event](https://support.microsoft.com/en-us/office/get-started-with-microsoft-teams-live-events-d077fec2-a058-483e-9ab5-1494afda578a#bkmk_roles "Roles in a Teams Live Event")
 
 ------------
 
