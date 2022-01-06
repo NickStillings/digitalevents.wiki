@@ -19,6 +19,31 @@ From technical setup to practice sessions to delivery prep, there's a lot to lea
 
 ***
 
+## Set up your Equipment and Environment
+Before you present a virtual event, you need to set up your tools and space. Presenters should have the following hardware for meetings:
+
+- **External microphone** - Audio is the - most important portion of your presentation. You should plan to have a microphone that is external to your computer. Avoid using laptop speakers/microphones for the best audio.
+- **Web Camera** - Select a web camera that delivers a minimum 720p (ideally 1080p) resolution. Position your camera at or slightly above eye level.
+- **Lighting** - If you will be presenting frequently, consider getting a stand-alone LED light to provide a higher-quality image on video. Avoid sitting where there is heavy backlighting.
+- **Multiple Monitors** - If you can, use at least two monitors during meetings. You can share the screen from one monitor and use the other monitor to keep notes, the Teams window, and other applications visible to you without distracting other participants.
+
+![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.speaker.6.setup.jpg)
+
+Presenters also need to set up the space around them. Consider the following changes to your environment before your virtual event.
+
+- Find a relatively quiet location with a good quality microphone.
+
+- Use a comfortable seating or standing arrangement. Make sure your setup doesn't introduce other noises (like a squeaky chair or a loud ceiling fan).
+
+- If you share space with others, consider putting a sign on your office door, letting those around you know when you are presenting or recording. This can help minimize interruptions while you're working.
+
+Finally, Test it! Ask for a rehearsal or schedule your own live event or Teams meeting to test your equipment. Use the test call feature in Microsoft Teams to record a voicemail that will play back to you so you can hear your own voice. **There is no substitute for a dry run or dress rehearsal!**
+
+
+
+
+***
+
 ## PowerPoint Presenter Coach
 
 Presentation skills are critical in the hybrid work environment, with more meetings and presentations than ever before. Presenter Coach provides users with feedback on their pace, use of monotone pitch, use of filler words, poor grammar, lack of originality, use of sensitive phrases, and more while they rehearse their presentations. At the end of each rehearsal, Presenter Coach generates a Summary Report highlighting key pieces of feedback to help digital event speakers become even better, more confident presenters.
