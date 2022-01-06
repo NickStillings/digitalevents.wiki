@@ -41,6 +41,35 @@ In a Teams Meeting, Teams can detect what’s said in a meeting and present real
 
 - [Use Live Captions in a Teams Meeting](https://support.microsoft.com/en-us/office/use-live-captions-in-a-teams-meeting-4be2d304-f675-4b57-8347-cbd000a21260 "Use Live Captions in a Teams Meeting")
 - [Use Live Captions in a Microsoft 365 Live Event Broadcast](https://support.microsoft.com/en-us/office/use-live-captions-in-a-live-event-1d6778d4-6c65-4189-ab13-e2d77beb9e2a "Use Live Captions in a Microsoft 365 Live Event Broadcast")
+
+
+------------
+
+### Enable Subtitles in PowerPoint Screen Sharing
+
+What if you are using (gasp!) something other than Microsoft Teams? PowerPoint for Microsoft 365 can transcribe your words as you present and display them on-screen as captions in the same language you are speaking, or as subtitles translated to another language. Use this if you are screen sharing the PowerPoint Show on your monitor.
+
+![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.12.subtitles.jpg)
+
+- [Present with real-time, automatic captions or subtitles in PowerPoint](https://support.microsoft.com/en-us/office/present-with-real-time-automatic-captions-or-subtitles-in-powerpoint-68d20e49-aec3-456a-939d-34a79e8ddd5f#:~:text=PowerPoint%20Set%20Subtitles%201%20On%20the%20Slide%20Show,bottom%20margin%20of%20the%20slide%20...%20See%20More. "Present with real-time, automatic captions or subtitles in PowerPoint")
+
+------------
+
+### PowerPoint Live in Microsoft Teams Meetings
+PowerPoint Live in Microsoft Teams is a new remote presenting and meeting experience. Instead of using your Teams client to send content into the meeting with a screen capture, PowerPoint Live lets you upload your presentation into the Teams Meeting, where it is rendered on the meeting stage in Teams. 
+
+**NOTE**: PowerPoint Live in Teams does **NOT** work in Teams Live Events, and Teams Meeting Recordings do **NOT** include PowerPoint Live annotations and animations.
+
+![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.12.pptlivegrid.jpg)
+- [Introducing PowerPoint Live in Teams Meetings](https://techcommunity.microsoft.com/t5/microsoft-365-blog/introducing-powerpoint-live-in-microsoft-teams/ba-p/2140980 "Introducint PowerPoint Live in Teams Meetings")
+- [Share PowerPoint Slides in a Teams Meeting](https://support.microsoft.com/en-us/office/share-powerpoint-slides-in-a-teams-meeting-fc5a5394-2159-419c-bc59-1f64c1f4e470 "Share PowerPoint Slides in a Teams Meeting")
+
+Attendees with visual impairments can benefit from assistive technologies in PowerPoint Live - PowerPoint Live is compatible with common screen readers, and includes a high contrast mode to make slides easier to see.
+
+![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.12.pptlive.jpg)
+
+- [Use a Screen Reader with PowerPoint Live](https://support.microsoft.com/en-us/office/use-a-screen-reader-to-attend-a-powerpoint-live-session-in-microsoft-teams-d2bdc7aa-4288-4159-a1ca-02f63e4a9a27#:~:text=Change%20to%20high%20contrast%20view%20In%20the%20Microsoft,%22View%20slides%20in%20high%20contrast%2C%22%20and%20press%20Enter. "Use a Screen Reader with PowerPoint Live")
+
 ------------
 
 ### Poll Attendees During a Teams Meeting
