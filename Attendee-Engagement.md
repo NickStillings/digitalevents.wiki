@@ -32,7 +32,7 @@ Make sure all attendees have opportunities to share information and ideas and as
 
 ------------
 
-### Enable Closed Captions or Subtitles.
+### Enable Closed Captions in Teams
 Closed captioning and subtitles can improve accessibility and inclusion in your digital event in several ways.  Closed captioning has always helped improve the accessibility of event content for those living with disabilities, mainly those viewers with any kind of hearing loss.  It also makes it easier for non-native language speakers to watch. But the experience can benefit everyone - Closed captions are known to improve the average watch time and to ensure that attendees stay engaged with your content.  
 
 In a Teams Meeting, Teams can detect what’s said in a meeting and present real-time captions. In the [new meeting experience](https://support.microsoft.com/en-us/topic/04533e91-3203-4530-a1c0-8f77c0731699 "new meeting experience"), your captions will include speaker attribution.  For Teams Live Events, attendees can view live captions and subtitles in up to six languages in addition to the language being spoken. Event organizers can select the languages from a list of over 50.
