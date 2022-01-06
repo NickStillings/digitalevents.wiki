@@ -64,7 +64,7 @@ Make sure all attendees have opportunities to share information and ideas and as
 **Attendee Reactions in Teams Meetings and Webinars**
 Encourage attendees to express themselves to help make Teams meetings more inclusive, engaging, and fun!  Attendees can hover over **Show reaction** in meeting controls at the upper-right area of the screen. They can select the reaction they want to express.  The reaction icon will appear for a few seconds in their live video feed or on their profile picture. 
 
-![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.6.reactions.jpg)
+![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.6.reactionsa.jpg)
 
 
 **Raise Hand for Question or Comment**
