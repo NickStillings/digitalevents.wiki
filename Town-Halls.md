@@ -8,6 +8,15 @@
 Employee engagement is a major contributor to workplace satisfaction, loyalty, and productivity in any organization.  From executive broadcasts to radio programs to recurring product training, digital event events in Microsoft 365 keep communities engaged across boundaries in real-time and as conversations evolve. The result is an informed and more connected workforce that feels deeply engaged with their corporate environment and included in company initiatives.
 
 
+**Microsoft CEO Connection**
+Microsoft has over 175,000 employees worldwide and identifying meaningful ways for the CEO to engage with them was at the top of our list. The Employee Town Hall and Q&A program was one of the first programs put into place as the CEO team thought about how Satya would engage with the global Microsoft employee base.
+
+![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.townhall.5.yammer.jpg)
+
+
+
+
+
 
 **Town Hall and All-Hands Digital Toolkit Resources**
 * **[Microsoft Employee CEO Q&A Playbook](https://github.com/NickStillings/digitalevents/blob/main/Digital%20Toolkit/Microsoft's%20Employee%20Q%26A%20Playbook%20(Pre-COVID).pdf)**
