@@ -42,7 +42,7 @@ We are fortunate to have an in-house media production group, Microsoft Studios, 
 2. Several studio-quality PCs also join the Teams Meeting and extract individual audio/video feeds using NDI Out in Teams.
 3. Our American Sign Language (ASL) interpreter listens to the Teams Meeting, and presents an ASL interpretation in a second Teams meeting. A separate studio PC is also joined to that meeting, extracting her video feed using [Network Device Interface (NDI) Out](https://support.microsoft.com/en-us/office/broadcasting-audio-and-video-from-teams-with-ndi-and-sdi-technology-e91a0adb-96b9-4dca-a2cd-07181276afa3 "Network Device Interface (NDI) Out")
 4. The NDI feeds are sent over a local area network (physical or virtual in Azure) to a media control switch and encoder. The encoder also has stills of each speaker in case their video freezes for any reason
-5. A producer arranges the video layout in the encode and sends it as an RTMP (Real-time emdia protocol) media stream into the Yammer Live Event.
+5. A producer arranges the video layout in the encode and sends it as an RTMP (Real-time Media Protocol) media stream into the Yammer Live Event.
 
 **Implications of This Advanced Production Approach**
 - Senior Leaders join a regular Teams Meeting, an experience they are familiar with
