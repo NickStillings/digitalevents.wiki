@@ -37,7 +37,7 @@ Closed captioning and subtitles can improve accessibility and inclusion in your 
 
 In a Teams Meeting, Teams can detect what’s said in a meeting and present real-time captions. In the [new meeting experience](https://support.microsoft.com/en-us/topic/04533e91-3203-4530-a1c0-8f77c0731699 "new meeting experience"), your captions will include speaker attribution.  For Teams Live Events, attendees can view live captions and subtitles in up to six languages in addition to the language being spoken. Event organizers can select the languages from a list of over 50.
 
-![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.11.captions.jpg)
+![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.11.captions2.jpg)
 
 - [Use Live Captions in a Teams Meeting](https://support.microsoft.com/en-us/office/use-live-captions-in-a-teams-meeting-4be2d304-f675-4b57-8347-cbd000a21260 "Use Live Captions in a Teams Meeting")
 - [Use Live Captions in a Microsoft 365 Live Event Broadcast](https://support.microsoft.com/en-us/office/use-live-captions-in-a-live-event-1d6778d4-6c65-4189-ab13-e2d77beb9e2a "Use Live Captions in a Microsoft 365 Live Event Broadcast")
