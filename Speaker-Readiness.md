@@ -27,7 +27,7 @@ Before you present a virtual event, you need to set up your tools and space. Pre
 - **Lighting** - If you will be presenting frequently, consider getting a stand-alone LED light to provide a higher-quality image on video. Avoid sitting where there is heavy backlighting.
 - **Multiple Monitors** - If you can, use at least two monitors during meetings. You can share the screen from one monitor and use the other monitor to keep notes, the Teams window, and other applications visible to you without distracting other participants.
 
-![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.speaker.6.setup.jpg)
+![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.speaker.6.setupa.jpg)
 
 Presenters also need to set up the space around them. Consider the following changes to your environment before your virtual event.
 
