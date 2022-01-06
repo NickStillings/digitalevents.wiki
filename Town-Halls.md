@@ -9,6 +9,7 @@ Employee engagement is a major contributor to workplace satisfaction, loyalty, a
 
 
 **Microsoft CEO Connection**
+
 Microsoft has over 175,000 employees worldwide and identifying meaningful ways for the CEO to engage with them was at the top of our list. The Employee Town Hall and Q&A program was one of the first programs put into place as the CEO team thought about how Satya would engage with the global Microsoft employee base.
 
 ![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.townhall.5.yammer.jpg)
