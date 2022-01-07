@@ -4,7 +4,7 @@
 
 
 ***
-### Organizer: Set Meeting Options for Engagement
+### Set Meeting Options for Engagement
 The default participant settings are for a Teams Meeting and Teams Live Event are determined by your organizations IT administrator. As the meeting organizer, you may want to change them for a specific meeting, event, or breakout session.  The organizer can make these changes on the Meeting options web page or Live Event dialog in Teams.
 
 **Meeting Options in Teams Meetings**
@@ -24,7 +24,7 @@ Resources
 
 
 ***
-### Moderator: Establish Norms and Encourage Participation
+### Establish Norms and Encourage Participation
 
 It is the role of the moderator to ensure everyone is included and engaged.  A moderator can help manage questions, take care of housekeeping and logistics, and ensure the presenter remains focused on content.
 
@@ -54,6 +54,18 @@ Consider holding an "Event Debrief" to allow speakers and moderators to share wh
 - [Change participant settings for a Teams meeting](https://support.microsoft.com/en-us/office/change-participant-settings-for-a-teams-meeting-53261366-dbd5-45f9-aae9-a70e6354f88e "Change participant settings for a Teams meeting")
 - [Roles in a Teams Meeting](https://support.microsoft.com/en-us/office/roles-in-a-teams-meeting-c16fa7d0-1666-4dde-8686-0a0bfe16e019 "Roles in a Teams Meeting")
 - [Roles in a Teams Live Event](https://support.microsoft.com/en-us/office/get-started-with-microsoft-teams-live-events-d077fec2-a058-483e-9ab5-1494afda578a#bkmk_roles "Roles in a Teams Live Event")
+
+
+------------
+
+### Spotlight Speakers
+During a Digital Event you may want to put focus on a specific person. Spotlighting a video is like pinning it for everyone in the meeting. Organizers and Presenters can pin up to seven video feeds (including their own) to highlight for everyone else.
+
+![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.18.spotlight.jpg)
+
+- [Spotlight Video in a Teams Meeting](https://support.microsoft.com/en-us/office/spotlight-someone-s-video-in-a-teams-meeting-58be74a4-efac-4e89-a212-8d198182081e "Spotlight Video in a Teams Meeting")
+
+Note: Video Spotlighting is a Teams Meeting feature. Live Event producers use the Producer View to select which speaker video to emphasize.
 
 ------------
 
