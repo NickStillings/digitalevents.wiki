@@ -69,7 +69,7 @@ Note: Video Spotlighting is a Teams Meeting feature. Live Event producers use th
 
 ------------
 
-### All: Ensure Everyone is Included.
+### Ensure Everyone is Included.
 Make sure all attendees have opportunities to share information and ideas and ask questions. Remote attendees should have equal opportunity to contribute as those together in a conference room. Also, consider that there could be unique accessibility needs or cultural differences among your attendees.
 
 
