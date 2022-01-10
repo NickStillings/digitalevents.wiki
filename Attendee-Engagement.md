@@ -8,11 +8,13 @@
 The default participant settings are for a Teams Meeting and Teams Live Event are determined by your organizations IT administrator. As the meeting organizer, you may want to change them for a specific meeting, event, or breakout session.  The organizer can make these changes on the Meeting options web page or Live Event dialog in Teams.
 
 **Meeting Options in Teams Meetings**
+
 You can also access Meeting Options Pane during the Teams Meeting, and make updates to options on the fly to enable or disable specific attendee engagement.  For example, you might disable meeting chat at the start, then enable it when you reach a Q&A portion of the session.
 
 ![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.14.meetingoptionsc.jpg)
 
 **Event Settings in Teams Live Events**
+
 If you are the organizer of a live event, you schedule it in Teams similar to the way you schedule a regular Teams meeting.  During the process you'll be prompted for Live Event settings. **Moderated Q&A is the only attendee engagement option in Live Events.** Live Events are broadcast events where attendees are viewing a media stream that's streamed to them across the Internet.
 
 ![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.engagement.13.liveeventsettings.jpg)
