@@ -8,7 +8,7 @@
 ***
 
 ## Microsoft Lists: Single Source of Truth for Event Planners
-Coordinating content, speakers, and the schedule for a digital event requires working form a single source of truth as an event planner. Tracking event details, ensuring planning and preparation is complete, and managing details is critical to success. Agenda items and breakout sessions generate “session metadata” like descriptions, speaker bios, meeting links, and other information that you need to track.  
+Coordinating content, speakers, and the schedule for a digital event requires working form a single source of truth as an event planner. Tracking event details, ensuring planning and preparation is complete, and managing details is critical to success. Agenda items and breakout sessions generate “session metadata” like descriptions, speaker bios, meeting links, and other information that you need to track. 
 
 Microsoft Lists are a great resource to keep everything in one spot – you can add columns to track status, sort, and filter views, and use formatting and rules to call attention to exceptions. The [Event Itinerary Template](https://support.microsoft.com/en-us/office/list-templates-in-microsoft-365-62f0e4cf-d55d-4f89-906f-4a34e036ded1 "Event Itinerary Template") in Microsoft Lists is designed for Event Organizers to manage and produce a digital event.  Microsoft Lists are modern SharePoint lists, they reside in SharePoint but have an improved UI and feature set. Create and share lists that help you track issues, assets, routines, contacts, inventory, and more.  
 
