@@ -8,7 +8,7 @@
 ## Microsoft Teams Sites and Channels
 You can use Microsoft Teams as your event venue, setting up a Team for the event, with individual channel for session tracks, attendee support, speaker support, attendee networking, and similar functions.  If you're hosting an internal event or your organization is familiar with Teams, this is an easy way to make a quick, simple venue that allows interactivity and content sharing. 
 
-There are some considerations: Teams is meant to be a collaborative workspace. Creating a Team for your event attendees means you aren't able to customize the look and feel of the experience (it's going to be the Teams interface). Channels are a great way to organize tracks, but be careful to explain Channel Meetings to your attendees. If you have multiple sessions inside a channel, they may accidentally attempt to join the wrong meeting or click "Meet Now" in the channel. Just be sure you provide guidance to attendees on how to navigate to specific track meetings or breakout sessions, based on your event design.
+There are some considerations: Teams is meant to be a collaborative workspace. Creating a Team for your event attendees means you aren't able to customize the look and feel of the experience (it's going to be the Teams interface). Channels are a great way to organize tracks, but be careful to explain Channel Meetings to your attendees. If you have multiple sessions inside a channel, they may accidentally attempt to join the wrong meeting or click "Meet Now" in the channel. Just be sure you provide guidance to attendees on how to navigate to specific track meetings or breakout sessions, based on your event design. 
 
 ![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.venue.3.channels.jpg)
 
