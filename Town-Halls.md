@@ -5,7 +5,7 @@
 
 ***
 
-Employee engagement is a major contributor to workplace satisfaction, loyalty, and productivity in any organization.  From executive broadcasts to radio programs to recurring product training, digital event events in Microsoft 365 keep communities engaged across boundaries in real-time and as conversations evolve. The result is an informed and more connected workforce that feels deeply engaged with their corporate environment and included in company initiatives.
+Employee engagement is a major contributor to workplace satisfaction, loyalty, and productivity in any organization.  From executive broadcasts to radio programs to recurring product training, digital event events in Microsoft 365 keep communities engaged across boundaries in real-time and as conversations evolve. The result is an informed and more connected workforce that feels deeply engaged with their corporate environment and included in company initiatives. 
 
 
 **Microsoft CEO Connection**
