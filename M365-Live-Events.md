@@ -30,7 +30,7 @@ You can create a live event wherever your audience, team, or community resides, 
 
 For more details on the three different Live Event options, see https://docs.microsoft.com/en-us/stream/live-event-m365.
 
-Live Event in Microsoft Teams | Live Event in Yammer | Live Event in Stream
+Live Event in Microsoft Teams | Live Event in Yammer | Live Event in Stream 
 --- | --- | ---
 ![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.broadcast.2.livemeetingteams.jpg)| ![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.broadcast.2.livemeetingyam.jpg) | ![](https://github.com/NickStillings/digitalevents/blob/main/Wiki%20Images/wiki.broadcast.2.livemeetingstream.jpg)
 
