@@ -5,7 +5,7 @@
 
 ***
 ### Set Meeting Options for Engagement
-The default participant settings are for a Teams Meeting and Teams Live Event are determined by your organizations IT administrator. As the meeting organizer, you may want to change them for a specific meeting, event, or breakout session.  The organizer can make these changes on the Meeting options web page or Live Event dialog in Teams.
+The default participant settings are for a Teams Meeting and Teams Live Event are determined by your organizations IT administrator. As the meeting organizer, you may want to change them for a specific meeting, event, or breakout session.  The organizer can make these changes on the Meeting options web page or Live Event dialog in Teams. 
 
 **Meeting Options in Teams Meetings**
 
